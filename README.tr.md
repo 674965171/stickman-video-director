@@ -9,11 +9,14 @@
 [![GitHub Yıldızları](https://img.shields.io/github/stars/kaomei/stickman-video-director?style=flat-square)](https://github.com/kaomei/stickman-video-director/stargazers)
 ![MIT Lisansı](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
-Ham metinleri dakikalar içinde yüksek tutunma oranlı animasyonlu açıklamalara dönüştürün — kanıtlanmış 14 farklı stil, seslendirme, dinamik kamera ve ses efektleriyle birlikte.
+**Yapay zekâ ajanınıza tek bir mesaj gönderin, bitmiş çöp adam videonuzu alın.**<br>
+Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 17 stil · Claude Code, Codex ve dahası
+
+💬 Tek mesaj → ✅ Senaryoyu ve önizlemeyi onaylayın → 🎬 Hazır video
 
 **Karmaşık After Effects kurgularına son. Aylık 50$'lık SaaS vergisi yok. Tükenmeden her gün yayınlayın.**
 
-[Hızlı Başlangıç](#quick-start) · [Vitrin](#style-gallery) · [SSS](#faq) · [Yol Haritası](#road-to-10000-stars--creator-ecosystem) · [Topluluk](#community)
+[Hızlı Başlangıç](#quick-start) · [X’te Rehber](https://x.com/AveryRunsAI/status/2124444676937621723) · [SSS](#faq) · [Yol Haritası](#road-to-10000-stars--creator-ecosystem) · [Topluluk](#community)
 
 *⭐ Yeni stil güncellemelerini ve özellikleri kaçırmamak için projeye Star verin.*
 
@@ -22,83 +25,106 @@ Ham metinleri dakikalar içinde yüksek tutunma oranlı animasyonlu açıklamala
 <table width="100%">
 <tr>
 <td width="50%" align="center">
-<strong>Klasik Siyah Beyaz</strong><br>
+<b>A1-</b><strong>Klasik Siyah Beyaz</strong><br>
 <a href="#a1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif" alt="Klasik siyah beyaz çöp adam animasyonu: siyah fonda beyaz çizgilerle bilgi anlatımı" width="90%"></a>
 </td>
 <td width="50%" align="center">
-<strong>Minimal Çizgi Sanatı</strong><br>
+<b>B1-</b><strong>Minimal Çizgi Sanatı</strong><br>
 <a href="#b1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="Minimalist el çizimi çöp adam videosu: canlı ifadeler, vurgulu metinler ve mikro animasyonlar" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>Modern ve Renkli</strong><br>
+<b>A2-</b><strong>Modern ve Renkli</strong><br>
 <a href="#a2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif" alt="Modern çöp adam animasyonu: kırmızı bereli karakter ve teknolojik ışık efektleri" width="90%"></a>
 </td>
 <td width="50%" align="center">
-<strong>Renkli El Çizimi</strong><br>
+<b>B2-</b><strong>Renkli El Çizimi</strong><br>
 <a href="#b2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="Renkli el çizimi çöp adam videosu: sessiz bir yatak odası ve nehirde süzülen bir düşünce" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>Tarih Öncesi Mağara</strong><br>
+<b>A3-</b><strong>Tarih Öncesi Mağara</strong><br>
 <a href="#a3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif" alt="Tarih öncesi çöp adam animasyonu: mağara hikâyesi ve beklenmedik bir son" width="90%"></a>
 </td>
 <!-- b3:hero:start -->
 <td width="50%" align="center">
-<strong>Retro TV Stili</strong><br>
+<b>B3-</b><strong>Retro TV Stili</strong><br>
 <a href="#b3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="Yuvarlak beyaz karakterlerle gece 3’te açılan TV hakkında kurgu gizem" width="90%"></a>
 </td>
 <!-- b3:hero:end -->
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>İç Isıtan Hikâyeler</strong><br>
+<b>A4-</b><strong>İç Isıtan Hikâyeler</strong><br>
 <a href="#a4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="İç ısıtan çöp adam animasyonu: renkli mekânlar ve gündelik duygular" width="90%"></a>
 </td>
 <td width="50%" align="center">
-<strong>Hayatta Kalma Gerilimi</strong><br>
+<b>B4-</b><strong>Hayatta Kalma Gerilimi</strong><br>
 <a href="#b4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4 · Hayatta Kalma Gerilimi" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>Tarihi Çizgi Film</strong><br>
+<b>A5-</b><strong>Tarihi Çizgi Film</strong><br>
 <a href="#style-5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan-hero.gif" alt="Tarihi çöp adam animasyonu: Edo dönemi Japonya’sında bir samurayın hikâyesi" width="90%"></a>
 </td>
 <!-- b5:hero:start -->
 <td width="50%" align="center">
-<strong>Karakterli Anlatım</strong><br>
+<b>B5-</b><strong>Karakterli Anlatım</strong><br>
 <a href="#b5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="B5: yardım isteme üzerine, animasyon sunucu ve ifadeli çöp adamlarla anlatım" width="90%"></a>
 </td>
 <!-- b5:hero:end -->
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>Amber Noir</strong><br>
+<b>A6-</b><strong>Amber Noir</strong><br>
 <a href="#a6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="Amber Noir çöp adam animasyonu: sıcak ışıklı ve derin gölgeli bir şehirde turuncu kapüşonlu karakter" width="90%"></a>
 </td>
 <!-- b6:hero:start -->
 <td width="50%" align="center">
-<strong>Dynamic Meme Animation</strong><br>
-<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Dynamic Meme Animation" width="90%"></a>
+<b>B6-</b><strong>Meme Story Animation</strong><br>
+<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
 </td>
 <!-- b6:hero:end -->
 </tr>
 <tr>
 <!-- a7:hero:start -->
 <td width="50%" align="center">
-<strong>Rubber Hose Animation</strong><br>
+<b>A7-</b><strong>Rubber Hose Animation</strong><br>
 <a href="#a7"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · Rubber Hose Animation" width="90%"></a>
 </td>
 <!-- a7:hero:end -->
 <!-- b7:hero:start -->
 <td width="50%" align="center">
-<strong>Piksel Tiyatrosu</strong><br>
+<b>B7-</b><strong>Piksel Tiyatrosu</strong><br>
 <a href="#b7"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="B7 · Piksel Tiyatrosu" width="90%"></a>
 </td>
 <!-- b7:hero:end -->
+</tr>
+<tr>
+<!-- a8:hero:start -->
+<td width="50%" align="center">
+<b>A8-</b><strong>Ghibli Esintili</strong><br>
+<a href="#a8"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · Ghibli Esintili" width="90%"></a>
+</td>
+<!-- a8:hero:end -->
+<!-- b8:hero:start -->
+<td width="50%" align="center">
+<b>B8-</b><strong>Yunan Mitolojisi</strong><br>
+<a href="#b8"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="B8 · Yunan Mitolojisi" width="90%"></a>
+</td>
+<!-- b8:hero:end -->
+</tr>
+<tr>
+<!-- a9:hero:start -->
+<td width="50%" align="center">
+<b>A9-</b><strong>Voksel Sandbox</strong><br>
+<a href="#a9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Voksel Sandbox" width="90%"></a>
+</td>
+<!-- a9:hero:end -->
+<td width="50%" align="center"></td>
 </tr>
 </table>
 
@@ -106,7 +132,7 @@ Ham metinleri dakikalar içinde yüksek tutunma oranlı animasyonlu açıklamala
 
 ## 🎬 İki video üretim modu: Model Engine vs Code Engine
 
-**Aynı çöp adam yönetmeni, iki görsel üretim yolu**: A modu, video modelleriyle kesintisiz çekimler üretir; B modu, görsel öğeleri kodla hareketlendirerek katmanlı animasyon oluşturur. Her iki modda da bir Agent, seçilen stilin kurallarına sıkı sıkıya uyarak süreci tamamlanmış videoya kadar otomatik yürütebilir.
+**Aynı çöp adam yönetmeni, iki görsel üretim yolu**: A modu, video modelleriyle kesintisiz çekimler üretir; B modu, görsel öğeleri kodla hareketlendirerek katmanlı animasyon oluşturur. Her iki modda da bir yapay zekâ ajanı, seçilen stilin kurallarına sıkı sıkıya uyarak süreci tamamlanmış videoya kadar otomatik yürütebilir.
 
 <table>
 <thead>
@@ -145,7 +171,7 @@ Ham metinleri dakikalar içinde yüksek tutunma oranlı animasyonlu açıklamala
 <tr>
 <td align="center" valign="middle"><strong>Maliyet</strong></td>
 <td align="left" valign="middle">Video modeli üretim kredilerini/puanlarını tüketir; daha uzun videolarda maliyet ve yeniden üretim yükü önemli ölçüde artar.</td>
-<td align="left" valign="middle">Video modeli kredisi gerekmez; mevcut Agent kotanızı ve temel görsel/TTS araçlarını kullanarak yerel olarak render eder.</td>
+<td align="left" valign="middle">Video modeli kredisi gerekmez; mevcut ajan kotanızı ve temel görsel/TTS araçlarını kullanarak yerel olarak render eder.</td>
 </tr>
 </tbody>
 </table>
@@ -182,7 +208,7 @@ Hangi stili seçeceğinize henüz karar vermediniz mi? Aşağıda her stilin ayr
 
 <strong>Gösterilen örneklere mümkün olduğunca yaklaşmak için Codex ve Claude Code gibi güçlü kodlama becerilerine sahip AI araçlarını tercih etmenizi öneririz.</strong>
 
-Skill, dosya okuma/yazma ve terminalde komut çalıştırma yeteneğine sahip diğer Agent araçlarına da kurulabilir. Ancak model becerileri, araç yapılandırması ve çalışma biçimi farklı olduğundan sonuçlar değişebilir.
+Skill, dosya okuma/yazma ve terminalde komut çalıştırma yeteneğine sahip diğer yapay zekâ ajanlarına da kurulabilir. Ancak model becerileri, araç yapılandırması ve çalışma biçimi farklı olduğundan sonuçlar değişebilir.
 
 ### Step 1: Skill'i kurun
 
@@ -194,6 +220,8 @@ https://github.com/kaomei/stickman-video-director
 
 Kurulum tamamlandığında SKILL.md dosyasını oku ve hazır olduğunu söyle.
 ```
+
+Terminali tercih ediyorsanız veya kurulum zaman aşımına uğrarsa [manuel kurulum kılavuzuna](skills/directing-stickman-videos/references/installation-troubleshooting.md) göz atabilirsiniz.
 
 ### Step 2: Stili ve modu seçin, tek bir istekle üretime başlayın
 
@@ -213,8 +241,8 @@ Gereksinimler: Yatay 16:9, A3 “Tarih Öncesi Mağara” stili; önce 30 saniye
 onayımdan sonra her sahne için bağımsız kullanılabilen video üretim istemlerini ver.
 ```
 
-- **Üretim akışı:** Çekim planını onayladıktan sonra videoları kendiniz üretebilir veya Agent'ın yerleşik tarayıcıyı kullanmasını isteyebilirsiniz. Önce düşük çözünürlükte bir deneme yapılır; sonuçtan memnun kaldığınızda üretim ve kurgu tamamlanır.
-- **Önerilen platform:** Örneklere yaklaşmak için Google Flow önerilir. İlk üretiminizde [X'teki ayrıntılı rehbere](https://x.com/CrazyKaomei/status/2102311241046008268) bakabilirsiniz.
+- **Üretim akışı:** Çekim planını onayladıktan sonra videoları kendiniz üretebilir veya ajanın yerleşik tarayıcıyı kullanmasını isteyebilirsiniz. Önce düşük çözünürlükte bir deneme yapılır; sonuçtan memnun kaldığınızda üretim ve kurgu tamamlanır. Üretilen klip kurgu için kaynak görüntüdür; bitmiş videodaki tek bir planla bire bir eşleşmesi gerekmez. Süresini hikâyeye ve modelin olanaklarına göre belirleyin, ardından klipleri kurguda kırpın, bölün ve birleştirin.
+- **Önerilen platform:** Örneklere yaklaşmak için Google Flow önerilir. İlk üretiminizde [X'teki ayrıntılı rehbere](https://x.com/AveryRunsAI/status/2124444676937621723?a=ONRkcoLggSVni_b78rQ&s=20) bakabilirsiniz.
 
 <a id="autopilot-start"></a>
 
@@ -230,7 +258,7 @@ Gereksinimler: Yatay 16:9, 8 dakika, B1 “Minimal Çizgi Sanatı” stili; anla
 onayımdan sonra tüm görsel öğelerin hazırlanmasını, kodlamayı ve yerel render işlemini otomatik tamamlayarak videonun tamamını teslim et.
 ```
 
-- **Üretim akışı:** Senaryo ve 20 saniyelik sesli örnek onaylandıktan sonra Agent, seçilen stile göre görsel öğeleri, animasyonu, altyazıları ve sesleri otomatik hazırlar; videonun tamamını yerelde render ederek önizlemesini sunar.
+- **Üretim akışı:** Senaryo ve 20 saniyelik sesli örnek onaylandıktan sonra ajan, seçilen stile göre görsel öğeleri, animasyonu, altyazıları ve sesleri otomatik hazırlar; videonun tamamını yerelde render ederek önizlemesini sunar.
 - **Bölgesel düzeltmeler:** Görüntüden veya sesten memnun kalmazsanız AI'dan yalnızca ilgili bölümü düzeltmesini, onayladığınız kısımları korumasını isteyebilirsiniz.
 
 ### Step 3: Kapak ve yayın metinlerini tek istekle oluşturun
@@ -249,7 +277,7 @@ AI, mod değiştirmeye veya yeniden yapılandırmaya gerek kalmadan stile uygun 
 
 ## 🎨 A · Model Engine stil galerisi
 
-Mevcut A modu örnekleri [Google Flow](https://flow.google.com/) ile hazırlanmıştır; dilerseniz başka bir video üretim platformu da seçebilirsiniz. <strong>Otomatik üretimi bir Agent'a bırakmadan önce hesabınıza giriş yapıldığından ve kullanılabilir üretim krediniz olduğundan emin olun.</strong>
+Mevcut A modu örnekleri [Google Flow](https://flow.google.com/) ile hazırlanmıştır; dilerseniz başka bir video üretim platformu da seçebilirsiniz. <strong>Otomatik üretimi bir ajana bırakmadan önce hesabınıza giriş yapıldığından ve kullanılabilir üretim krediniz olduğundan emin olun.</strong>
 
 Stiller A1, A2, A3… olarak güncellenir. Her stilin altında ilgili animasyon örnekleri yer alır.
 
@@ -358,8 +386,8 @@ Uyandığınızda her şey on bin kat ucuzlamış olsa? Görsel ilham, YouTube�
 
 İnce çizgili bir çöp adam, özenle çizilmiş retro dekorlarda hareket eder. Esnek uzuvlar, güçlü yüz ifadeleri ve kesintisiz oyunculuk, gündelik aksilikleri teatral komediye dönüştürür. Adaçayı yeşili, fildişi ve az miktarda soluk kırmızı dönem hissini korur.
 
-- **Görsel özellikler**：Beyaz yuvarlak yüz, iki kıvrık saç teli ve ince çizgili gövde tutarlıdır; mürekkep konturları, mat boya dokuları, nesne etkileşimi ve anlatıya uygun kurgu.
-- **Uygun içerikler**：Absürt komedi, gündelik yaşam öyküleri, sürpriz sonlu hikâyeler ve müzik odaklı kısa filmler.
+- **Görünüm**: Beyaz yuvarlak yüz, iki kıvrık saç teli ve ince çizgili gövde tutarlıdır; mürekkep konturları, mat boya dokuları, nesne etkileşimi ve anlatıya uygun kurgu.
+- **İyi anlattığı konular**: Absürt komedi, gündelik yaşam öyküleri, sürpriz sonlu hikâyeler ve müzik odaklı kısa filmler.
 
 | Örnek 1: Peşindeki bulut | Örnek 2: Yağmurlu bir sokak |
 |:---:|:---:|
@@ -370,18 +398,41 @@ Uyandığınızda her şey on bin kat ucuzlamış olsa? Görsel ilham, YouTube�
 
 <a id="a8"></a>
 
-### A8: Yakında…
+### A8: Ghibli Esintili
 
-Model Engine için yeni stiller hazırlanıyor. [Projeye yıldız verin](#road-to-10000-stars--creator-ecosystem) ve gelecek güncellemeleri takip edin!
+Masmavi gökyüzü ve deniz, yükselen kümülüs bulutları ve güneşin ısıttığı taş duvarlar, elle boyanmış aydınlık bir dünya kurar. Denizden esen rüzgâr çamaşırları dalgalandırır, sokaktaki tenteleri kaldırır ve kuryenin omuz çantasından bir mektubu uçurur. Küçük bir macera, gündelik hayatın bu ayrıntılarından doğar.
 
+- **Görsel özellikler**: İncelikle boyanmış guaj fonlar, doygun renk alanları ve güneşin düşürdüğü belirgin gölgeler, klasik selüloit animasyonundaki gibi düz renklerle boyanan karakterleri öne çıkarır. Çöp adamların yüzleri yuvarlaktır, gözleri noktayla, kolları ve bacakları ince çizgilerle gösterilir.
+- **Uygun içerikler**: Gezi hikâyeleri, gündelik maceralar, meslek öyküleri ve biraz hayal gücüyle anlatılan masallar.
+
+| Örnek 1: Dağ Atölyesi | Örnek 2: Sahil Kuryesi |
+|:---:|:---:|
+| <a href="assets/readme/style-8-graphic-novel-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel-2.gif" alt="A8 · Ghibli Esintili · Örnek 1: Dağ Atölyesi" width="360"></a> | <a href="assets/readme/style-8-graphic-novel.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · Ghibli Esintili · Örnek 2: Sahil Kuryesi" width="360"></a> |
+| Geniş dağ manzarası · Rüzgâr ve ip çekme | Boyalı sahil sokakları · Bisiklet ve havada yakalanan mektup |
+
+---
+
+<a id="a9"></a>
+
+### A9: Voksel Sandbox
+
+Küp kafalı bir çöp adam bloklardan oluşan dünyada koşar, zıplar ve düzenekleri çalıştırır. Her hareketin sonucu ekranda görülür.
+
+- **Görsel özellikler**: Beyaz küp kafa, iki kare göz ve ince siyah uzuvlar. Mekânlar ışıldayan bir mantar korusundan güneşli çatılara uzanır.
+- **Uygun içerikler**: Kısa maceralar, inşa bulmacaları, kurtarma öyküleri ve net hedefli oyun tarzı hikâyeler.
+
+| Örnek 1: Çatıdaki Yel Değirmeni | Örnek 2: Mantar Korusunda Işıklar Yanıyor |
+|:---:|:---:|
+| <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · Voksel Sandbox · Örnek 1: Çatıdaki Yel Değirmeni" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Voksel Sandbox · Örnek 2: Mantar Korusunda Işıklar Yanıyor" width="360"></a> |
+| Gün batımında çatılar · Krank kolu çiçeklere su taşıyor | Parlayan mantar korusu · Enerji bloğu yolu aydınlatıyor |
 
 <a id="b-styles"></a>
 
 ## 🤖 B · Code Engine stil galerisi
 
-Mevcut B modu örneklerinin tamamı Codex ile hazırlanmıştır: görsel öğeler yerleşik <strong><code>gpt-image-2</code></strong> modeliyle üretilir, ardından katmanlı animasyon kodla kontrol edilerek video yerelde render edilir. Otomatik üretimi başka bir Agent'a bırakmadan önce <strong>dosya okuma/yazma ve terminalde komut çalıştırma yeteneğine sahip olduğundan, gerekli araçların da yapılandırıldığından emin olun.</strong>
+Mevcut B modu örneklerinin tamamı Codex ile hazırlanmıştır: görsel öğeler yerleşik <strong><code>gpt-image-2</code></strong> modeliyle üretilir, ardından katmanlı animasyon kodla kontrol edilerek video yerelde render edilir. Otomatik üretimi başka bir ajana bırakmadan önce <strong>dosya okuma/yazma ve terminalde komut çalıştırma yeteneğine sahip olduğundan, gerekli araçların da yapılandırıldığından emin olun.</strong>
 
-Stiller B1, B2, B3… olarak güncellenir. Her stilin altında ilgili tamamlanmış video örnekleri yer alır.
+Stiller B1, B2, B3… olarak güncellenir. Her stilin altında ilgili tamamlanmış video örnekleri yer alır. Örneklerin altında geçen Bodi, Fola, Brian, Claire ve The Pharaoh 3 gibi adlar, bu videolarda kullanılan sentetik seslerin adlarıdır; dilediğiniz sesi seçebilirsiniz.
 
 <a id="b1"></a>
 
@@ -455,7 +506,7 @@ Gece yarısı ilginç bir yayına rastlamak gibi. YouTube’daki [@BradikininVid
     <td width="50%" align="center"><a href="assets/readme/b3-tv-dog.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-dog.gif" alt="Beyaz-gri karakterler ve yerel animasyonla köpek davranışı açıklaması" width="360"></a></td>
   </tr>
   <tr>
-    <td align="center">Kurgu gerilim · Sahne geçişleri · TV dokusu</td>
+    <td align="center">Kurgusal gerilim · Sahne geçişleri · TV dokusu</td>
     <td align="center">Google Gemini · Hayvan davranışları · Yerel tepkiler · Bodi anlatımı</td>
   </tr>
 </table>
@@ -500,9 +551,9 @@ Bir geri sayım. Gece gelen bir telefon. Asla çiğnememeniz gereken bir kural. 
 
 Sevdiğiniz avatarı kanalınızın sunucusuna dönüştürün; tanınmış karakterleri kullanmak için izin gerekir. Sunucu ekranın köşesinde anlatırken soldaki çöp adamlar fikri küçük bir sahneye dönüştürür: faturalar tarafından sürüklenir, baskı altında ezilir ya da görsel bir esprinin içine düşerler. Soyut fikirler bile eğlenceli ve akılda kalıcı olur.
 
-- **Görsel tarz**: Sıcak kâğıt dokusu, kendine özgü bir sunucu ve siyah-kırmızı vurgulu yazılar. Abartılı ağırlık, geri sıçrama ve dönüşen nesneler, açıklamaları görsel metaforlara çevirir.
-- **Ses atmosferi**: Net anlatım öndedir; dudak hareketleri, ifadeler ve altyazılar sesi takip eder. Efektler hareketin vurucu anına oturur, hafif müzik konuşmanın önüne geçmez.
-- **Uygun içerikler**: Bilgilendirici anlatımlar, gündelik psikoloji, yaşamdan gözlemler, popüler kültür ve esprili yorumlar.
+- **Görünüm**: Sıcak kâğıt dokusu, kendine özgü bir sunucu ve siyah-kırmızı vurgulu yazılar. Abartılı ağırlık, geri sıçrama ve dönüşen nesneler, açıklamaları görsel metaforlara çevirir.
+- **Ses dünyası**: Net anlatım öndedir; dudak hareketleri, ifadeler ve altyazılar sesi takip eder. Efektler hareketin vurucu anına oturur, hafif müzik konuşmanın önüne geçmez.
+- **İyi anlattığı konular**: Bilgilendirici anlatımlar, gündelik psikoloji, yaşamdan gözlemler, popüler kültür ve esprili yorumlar.
 
 <table width="100%">
   <tr>
@@ -514,8 +565,8 @@ Sevdiğiniz avatarı kanalınızın sunucusuna dönüştürün; tanınmış kara
     <td width="50%" align="center"><a href="assets/readme/b5-character-explainer-crazymei.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/readme/previews/b5-character-explainer-crazymei.gif" alt="B5: Crazy Mei üç video hatasını görsel metaforlar ve fiziksel komediyle anlatıyor" width="360"></a></td>
   </tr>
   <tr>
-    <td align="center">The Pharaoh 3 seslendirme · Animasyon sunucu · Abartılı hareketler</td>
-    <td align="center">Claire seslendirme · Crazy Mei sunumu · Görsel metaforlar</td>
+    <td align="center">The Pharaoh 3 seslendirmesi · Animasyonlu sunucu · Abartılı hareketler</td>
+    <td align="center">Claire seslendirmesi · Crazy Mei sunumu · Görsel metaforlar</td>
   </tr>
 </table>
 
@@ -526,13 +577,13 @@ Sevdiğiniz avatarı kanalınızın sunucusuna dönüştürün; tanınmış kara
 <!-- b6:section:start -->
 <a id="b6"></a>
 
-### B6: Dynamic Meme Animation
+### B6: Meme Story Animation
 
 Abartılı meme ifadeleri, serbest el çizgileri ve yumuşak renkler, sıra dışı hikâyeleri canlı kısa animasyonlara dönüştürür. Görsel tarz, YouTube’daki [@RicksClips3000](https://www.youtube.com/@RicksClips3000) kanalından (**yaklaşık 180 bin abone**) ilham alır. Geniş sahneler karakterlere, nesnelere ve kameraya hareket alanı açar.
 
 - **Görünüm**: Kalınlığı değişen mürekkep çizgileri, mat boyama ve yumuşak ışık, başı, bedeni ve sahneyi tutarlı bir el çizimi tarzında birleştirir; **dikey formatta daha iyi sonuç verir**.
 - **Hareket**: Yanal takip, katmanlı derinlik, nesne alışverişi ve tepki yakın planları hikâyeyi izler; her esprinin anlaşılması için duraklamalar bırakır.
-- **Uygun konular**: Tarihin tuhaf olayları, dolandırıcılık hikâyeleri, absürt komedi ve sürpriz sonlu kısa öyküler.
+- **İyi anlattığı konular**: Tarihin tuhaf olayları, dolandırıcılık hikâyeleri, absürt komedi ve sürpriz sonlu kısa öyküler.
 
 <table width="100%">
   <tr>
@@ -560,18 +611,18 @@ Abartılı meme ifadeleri, serbest el çizgileri ve yumuşak renkler, sıra dı�
 
 Küçük pikseller, büyük sonuçlar. Beyaz çöp adamlar günlük seçimleri küçük oyun dünyalarına dönüştürür; basılan bir düğme, kaçan bir fırsat ya da tek bir “fark etmez” her şeyi değiştirebilir.
 
-- **Görsel kimlik**: Keskin piksel çizgileri, ifadeli beyaz karakterler ve her sahneye özel renkler; bulanık ölçekleme veya pürüzsüz vektör taklitleri yok.
-- **Hareketle anlatım**: Karakterler, nesneler ve çevre hikâyeye hayat verir. Finalde kısa bir düşünce, retro tuş sesleri, küçük hareketler, hafifçe yanıp sönen yazı ve uygun müzik iz bırakır.
-- **Uygun içerikler**: Seçim odaklı hikâyeler, ironik hayat dersleri, kara mizah ve oyun hissi taşıyan duygusal masallar.
+- **Görünüm**: Keskin piksel çizgileri, ifadeli beyaz karakterler ve her sahneye özel renkler; bulanık ölçekleme veya pürüzsüz vektör taklitleri yok.
+- **Hareket**: Karakterler, nesneler ve çevre hikâyeye hayat verir. Finalde kısa bir düşünce, retro tuş sesleri, küçük hareketler, hafifçe yanıp sönen yazı ve uygun müzik iz bırakır.
+- **İyi anlattığı konular**: Seçim odaklı hikâyeler, ironik hayat dersleri, kara mizah ve oyun hissi taşıyan duygusal masallar.
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center">Örnek 1: sürekli “fark etmez” dersen ne olur?</th>
-    <th width="50%" align="center">Örnek 2: hayatını hızlı ileri sarma</th>
+    <th width="50%" align="center">Örnek 1: Sürekli “fark etmez” dersen ne olur?</th>
+    <th width="50%" align="center">Örnek 2: Hayatını hızlı ileri sarma</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="assets/readme/b7-pixel-theater-opening.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="Örnek 1: sürekli “fark etmez” dersen ne olur?" width="360"></a></td>
-    <td width="50%" align="center"><a href="assets/readme/b7-fast-forward-excerpt.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-fast-forward-excerpt.gif" alt="Örnek 2: hayatını hızlı ileri sarma" width="360"></a></td>
+    <td width="50%" align="center"><a href="assets/readme/b7-pixel-theater-opening.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="Örnek 1: Sürekli “fark etmez” dersen ne olur?" width="360"></a></td>
+    <td width="50%" align="center"><a href="assets/readme/b7-fast-forward-excerpt.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-fast-forward-excerpt.gif" alt="Örnek 2: Hayatını hızlı ileri sarma" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Piksel karakter animasyonu · Oyun esintili müzik ve ses efektleri</td>
@@ -581,9 +632,39 @@ Küçük pikseller, büyük sonuçlar. Beyaz çöp adamlar günlük seçimleri k
 
 <!-- b7:section:end -->
 
+<!-- b8:section:start -->
 <a id="b8"></a>
 
-### B8: Yakında…
+### B8: Yunan Mitolojisi
+
+Bir dal altına dönüşür, akşam yemeği ise bir krize. Görsel stil, YouTube’daki [@HeyHistorically](https://www.youtube.com/@HeyHistorically) kanalından (**yaklaşık 1,65 milyon abone**) ilham alır. Tapınaklarda, avlularda ve saraylarda tanrıların gücü, insan arzuları ve kaderin bedeli gözlerinizin önünde gelişen hikâyelere dönüşür.
+
+- **Görsel kimlik**: İfadeli beyaz yüzler, birbirinden ayırt edilen tanrılar ve belirgin cel-shading ışık-gölge düzeni, mitolojik dünyaya derinlik katar.
+- **Hareketle anlatım**: Karakterler, nesneler ve dekor bağımsız katmanlarda hareket eder; küçük jestler, derinliği açığa çıkaran sahneler ve amaca yönelik kamera hareketleri hikâyeyi ilerletir.
+- **Uygun içerikler**: Yunan mitleri, efsaneler ve güç, kader ile zor seçimler üzerine kısa hikâyeler.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Örnek 1: Midas ve Altın Dokunuş</th>
+    <th width="50%" align="center">Örnek 2: Şafaksız Krallık</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.24/b8-midas-approved-r3-v1.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="Örnek 1: Midas ve Altın Dokunuş" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.24/b8-kingdom-without-dawn.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-greek-mythology.gif" alt="Örnek 2: Şafaksız Krallık" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Myrrdin anlatımı · Çizgi film karakter animasyonu · Hikâyeye eşlik eden ses efektleri</td>
+    <td align="center">Karakter seslendirmeleri · Derinliği ortaya çıkaran sahneler · Hikâyeye eşlik eden ses efektleri</td>
+  </tr>
+</table>
+
+<!-- b8:section:end -->
+
+---
+
+<a id="b9"></a>
+
+### B9: Yakında…
 
 Yeni Code Engine stilleri ve kod tabanlı animasyonlar hazırlanıyor. [Projeye yıldız verin](#road-to-10000-stars--creator-ecosystem) ve gelecek güncellemeleri takip edin!
 
@@ -657,7 +738,7 @@ Bu video için Küçük Resim ve Yayınlama Kitini oluştur:
 
 ### Q1. Gerçekten %100 ücretsiz mi? Gizli ücretler var mı?
 
-Evet. Stickman Video Director, MIT lisansıyla %100 ücretsiz ve açık kaynaklıdır. Kişisel ve ticari projelerinizde özgürce kullanabilirsiniz. Aylık 30–60 dolar isteyen kapalı SaaS platformlarının aksine bu projede abonelik ücreti yoktur. Yalnızca bağlamayı seçtiğiniz modellere göre Google Gemini, Claude veya ElevenLabs gibi üçüncü taraf API kullanımınızı ödersiniz.
+Evet, Skill'in kendisi ücretsizdir: MIT lisanslı açık kaynaktır, kişisel ve ticari projelerde kullanılabilir ve aylık 30–60 dolar isteyen SaaS araçlarının aksine abonelik ücreti yoktur. Gizli ücret yoktur, ancak bağladığınız hizmetlerin kendi maliyetleri vardır: yapay zekâ ajanınızın planı (Codex veya Claude Code gibi), görsel veya ses için üçüncü taraf API kullanımı (Google Gemini veya ElevenLabs gibi) ve Model Engine (A) için Google Flow gibi platformlarda video üretme kredileri.
 
 <!-- readme:platforms -->
 
@@ -687,28 +768,29 @@ Geleneksel yapay zekâ araçları metni yalnızca birebir resimlere dönüştür
 
 ### Q6. Bu videolardan YouTube ve TikTok’ta para kazanabilir miyim?
 
-Evet, kesinlikle. Yüzünü göstermeyen içerik üreticilerinin önemli bir kaygısı, YouTube’un “Reused Content” veya düşük emekli yapay zekâ içeriklerine yönelik para kazanmayı kapatma politikasıdır. Stickman Video Director özel hikâye örgüleri, benzersiz anlatım temposu ve özgün görsel sahneleme yazdığı için çıktınız tamamen özgündür. Yüzlerce kanal, YouTube Partner Program (YPP) kapsamında çöp adam anlatı videolarından başarıyla gelir elde ediyor.
+Evet, videoları kendiniz yayımlayıp para kazanmak için kullanabilirsiniz. Yüzünü göstermeyen içerik üreticilerinin önemli bir kaygısı, YouTube’un “Reused Content” politikasıdır. Her video kendi senaryosunu, temposunu ve görsel sahnelemesini alır; hazır görüntüler yeniden kullanılmaz ve bu politika tam olarak buna bakar. Yine de YouTube Partner Program (YPP) veya TikTok Creator Rewards Program onayına, kanalınızın bütününe bakarak her platform kendisi karar verir: kendi fikirlerinizi ve sesinizi ekleyin, düzenli yayın yapın ve her platformun yapay zekâ ile üretilen içerik kurallarına uyun.
 
 ### Q7. Programlama bilgisine veya pahalı bir GPU’ya ihtiyacım var mı?
 
-Kendiniz kod yazmanız veya üst düzey bir GPU satın almanız gerekmez. A modu çevrimiçi video platformlarını kullanabilir; B modunda ise Agent kodu yazar ve yerel olarak render alır. Bilgisayarın performansı üretim hızını etkiler, ancak belirleyici etken değildir.
+Kendiniz kod yazmanız veya üst düzey bir GPU satın almanız gerekmez. A modu çevrimiçi video platformlarını kullanabilir; B modunda ise ajan kodu yazar ve yerel olarak render alır. Bilgisayarın performansı üretim hızını etkiler, ancak belirleyici etken değildir.
 
 <!-- readme:contribute -->
 
 <a id="road-to-10000-stars--creator-ecosystem"></a>
 
-## ⭐ 20,000 Stars’a doğru ve içerik üreticisi ekosistemi
+## ⭐ 20,000 Stars’a doğru
 
-**Her yıldız bir sonraki yeniliğe güç verir!** Tek başına içerik üretenlerin aylık 50 dolarlık SaaS abonelikleri olmadan yüzlerini göstermedikleri kanallar yönetebilmesi için birlikte %100 ücretsiz, açık kaynaklı bir stüdyo kuruyoruz.
+**Her yıldız bir sonraki yeniliğe güç verir!** Tek başına içerik üretenlerin aylık 50 dolarlık SaaS abonelikleri olmadan yüzlerini göstermedikleri kanallar yönetebilmesi için birlikte ücretsiz, açık kaynaklı bir stüdyo kuruyoruz. Bir sonraki aşamanın kilidini açmak için [projeye yıldız verin](https://github.com/kaomei/stickman-video-director).
 
 - [x] **1,000 Stars**: Model Engine + 5 temel görsel stil yayımlandı
-- [x] **3,000 Stars**: tek tıkla video üreten Code Engine yayımlandı
+- [x] **3,000 Stars**: Senaryodan hazır videoya kadar üreten Code Engine yayımlandı
 - [x] **6,000 Stars**: 10’dan fazla yüksek kaliteli yeni görsel stil yayımlandı
 - [ ] **🔥 10,000 Stars**:
   - A ve B modları için ortak 1,000’den fazla YouTube senaryosu istemi
-  - [B ses kütüphanesi](skills/directing-stickman-videos/references/b-audio-library.md): 774 efekt/geçiş + 31 müzik + 85 kısa jingle; B stili/sahne önerileri, çevrimdışı dışa aktarma, öğe lisansları ve gerekli atıflarla
+  - [B ses kütüphanesi](skills/directing-stickman-videos/references/b-audio-library.md): şimdiden kullanılabilir — 774 efekt/geçiş, 31 müzik ve 85 kısa jingle; lisanslı ve kullanıma hazır
 - [ ] **20,000 Stars**:
-  - Stickman AI Studio’nun açılışı — fikirden tamamlanmış videoya, otomatik pilotta
+  - Channel Autopilot — kanalınızın konusunu verin; küçük resimleri ve başlıklarıyla bir haftalık yayına hazır videoyu tek seferde alın
+  - Stickman AI Studio’nun açılışı — açık kaynaklı bir masaüstü uygulaması: senaryoyu yapıştırın, stili seçin, her sahneyi görsel zaman çizelgesinde önizleyip düzenleyin ve render alın. Terminal gerekmez
   - Daha fazla sürpriz yolda — birlikte heyecanla bekleyelim
 
 <div align="center">
@@ -725,7 +807,7 @@ Kendiniz kod yazmanız veya üst düzey bir GPU satın almanız gerekmez. A modu
 
 ## 🔮 Planlanan görsel stiller
 
-Yüz göstermeyen YouTube kanallarında en çok talep edilen nişler için yeni uzmanlaşmış motorlar eğitiyoruz:
+Yüz göstermeyen YouTube kanallarında en çok talep edilen nişler için yeni stiller geliştiriyoruz:
 
 - **OverSimplified tarzı tarih ve efsaneler** — Küçük tarihî figürler, fetih okları ve hicivli savaş haritaları
 - **Çöp adam dövüşü ve hız çizgileri** — Alan Becker tarzı dinamik dövüş, dövüş sanatları ve darbe kareleri
@@ -743,7 +825,7 @@ Bir stil fikriniz mi var veya öne çıkmak mı istiyorsunuz? [Telegram toplulu�
 - **Stil isteyin**: görsel referans bağlantısını + ele almak istediğiniz nişi gönderin.
 - **Eserinizi tanıtalım**: bu araçla video mu yaptınız? Bu README’de ve resmî YouTube kanalımızda sergilenmesi için bağlantısını gönderin!
 
-🔔 **Günlük video iş akışları, otomasyon araçları ve kanal büyütme prosedürleri için X’te [@CrazyKaomei](https://x.com/CrazyKaomei) hesabını takip edin.**
+🔔 **Yeni eğitimler, video iş akışları, otomasyon araçları ve kanal büyütme ipuçları için X’te [@AveryRunsAI](https://x.com/AveryRunsAI) hesabını takip edin.**
 
 ## 📄 Lisans
 

@@ -9,11 +9,14 @@
 [![GitHub Stars](https://img.shields.io/github/stars/kaomei/stickman-video-director?style=flat-square)](https://github.com/kaomei/stickman-video-director/stargazers)
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
-텍스트 원고를 몇 분 만에 높은 시청 지속 시간의 애니메이션 영상으로 —— 검증된 14가지 비주얼 스타일, 나레이션, 카메라 무빙, 사운드 디자인까지 한 번에.
+**AI 에이전트에게 메시지 한 줄만 보내면, 완성된 스틱맨 영상이 돌아옵니다.**<br>
+대본·내레이션·자막·사운드까지 한 번에 · 검증된 17가지 스타일 · Claude Code, Codex 등 지원
+
+💬 메시지 한 줄 → ✅ 대본과 미리보기 확인 → 🎬 완성 영상
 
 **복잡한 모션 그래픽 작업 불필요. 매달 50달러의 SaaS 구독료도 제로. 지치지 않고 매일 업로드.**
 
-[빠른 시작](#quick-start) · [쇼케이스](#style-gallery) · [FAQ](#faq) · [로드맵](#road-to-10000-stars--creator-ecosystem) · [커뮤니티](#community)
+[빠른 시작](#quick-start) · [X 가이드](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [로드맵](#road-to-10000-stars--creator-ecosystem) · [커뮤니티](#community)
 
 *⭐ 저장소를 Star하고 다음 스타일 업데이트와 새로운 기능을 가장 먼저 확인하세요.*
 
@@ -22,83 +25,106 @@
 <table width="100%">
 <tr>
 <td width="50%" align="center">
-<strong>클래식 흑백 스타일</strong><br>
+<b>A1-</b><strong>클래식 흑백 스타일</strong><br>
 <a href="#a1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif" alt="클래식 흑백 스틱맨 애니메이션: 검은 배경과 흰 선으로 전달하는 지식·정보" width="90%"></a>
 </td>
 <td width="50%" align="center">
-<strong>미니멀 라인 아트</strong><br>
+<b>B1-</b><strong>미니멀 라인 아트</strong><br>
 <a href="#b1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="미니멀 손그림 스틱맨 영상: 생생한 표정, 핵심 문구, 부분 애니메이션" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>모던 팝 스타일</strong><br>
+<b>A2-</b><strong>모던 팝 스타일</strong><br>
 <a href="#a2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif" alt="모던 팝 스틱맨 애니메이션: 빨간 비니 캐릭터와 테크 조명 연출" width="90%"></a>
 </td>
 <td width="50%" align="center">
-<strong>컬러 손그림</strong><br>
+<b>B2-</b><strong>컬러 손그림</strong><br>
 <a href="#b2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="컬러 손그림 스틱맨 영상: 조용한 침실과 강을 따라 떠가는 생각" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>선사시대 동굴 스타일</strong><br>
+<b>A3-</b><strong>선사시대 동굴 스타일</strong><br>
 <a href="#a3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif" alt="선사시대 동굴 스틱맨 애니메이션: 동굴을 배경으로 한 반전 이야기" width="90%"></a>
 </td>
 <!-- b3:hero:start -->
 <td width="50%" align="center">
-<strong>레트로 TV 스타일</strong><br>
+<b>B3-</b><strong>레트로 TV 스타일</strong><br>
 <a href="#b3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="둥근 흰색 캐릭터로 표현한 새벽 3시 TV 미스터리" width="90%"></a>
 </td>
 <!-- b3:hero:end -->
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>따뜻한 일상 이야기 스타일</strong><br>
+<b>A4-</b><strong>따뜻한 일상 이야기 스타일</strong><br>
 <a href="#a4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="따뜻한 일상 스틱맨 애니메이션: 다채로운 배경과 공감 가는 순간" width="90%"></a>
 </td>
 <td width="50%" align="center">
-<strong>서바이벌 스릴러</strong><br>
+<b>B4-</b><strong>서바이벌 스릴러</strong><br>
 <a href="#b4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4 · 서바이벌 스릴러" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>역사 카툰 스타일</strong><br>
+<b>A5-</b><strong>역사 카툰 스타일</strong><br>
 <a href="#style-5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan-hero.gif" alt="역사 카툰 스틱맨 애니메이션: 에도 시대 사무라이 이야기" width="90%"></a>
 </td>
 <!-- b5:hero:start -->
 <td width="50%" align="center">
-<strong>캐릭터 해설</strong><br>
+<b>B5-</b><strong>캐릭터 해설</strong><br>
 <a href="#b5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="도움 요청의 심리를 설명하는 B5 영상: 애니메이션 진행자와 표정이 풍부한 스틱맨" width="90%"></a>
 </td>
 <!-- b5:hero:end -->
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>Amber Noir</strong><br>
+<b>A6-</b><strong>Amber Noir</strong><br>
 <a href="#a6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="Amber Noir 스틱맨 애니메이션: 따뜻한 조명과 깊은 그림자의 도시 속 주황색 후드티 캐릭터" width="90%"></a>
 </td>
 <!-- b6:hero:start -->
 <td width="50%" align="center">
-<strong>Dynamic Meme Animation</strong><br>
-<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Dynamic Meme Animation" width="90%"></a>
+<b>B6-</b><strong>Meme Story Animation</strong><br>
+<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
 </td>
 <!-- b6:hero:end -->
 </tr>
 <tr>
 <!-- a7:hero:start -->
 <td width="50%" align="center">
-<strong>러버 호스 애니메이션</strong><br>
+<b>A7-</b><strong>러버 호스 애니메이션</strong><br>
 <a href="#a7"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · 러버 호스 애니메이션" width="90%"></a>
 </td>
 <!-- a7:hero:end -->
 <!-- b7:hero:start -->
 <td width="50%" align="center">
-<strong>픽셀 시어터</strong><br>
+<b>B7-</b><strong>픽셀 시어터</strong><br>
 <a href="#b7"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="B7 · 픽셀 시어터" width="90%"></a>
 </td>
 <!-- b7:hero:end -->
+</tr>
+<tr>
+<!-- a8:hero:start -->
+<td width="50%" align="center">
+<b>A8-</b><strong>지브리풍</strong><br>
+<a href="#a8"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · 지브리풍" width="90%"></a>
+</td>
+<!-- a8:hero:end -->
+<!-- b8:hero:start -->
+<td width="50%" align="center">
+<b>B8-</b><strong>그리스 신화</strong><br>
+<a href="#b8"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="B8 · 그리스 신화" width="90%"></a>
+</td>
+<!-- b8:hero:end -->
+</tr>
+<tr>
+<!-- a9:hero:start -->
+<td width="50%" align="center">
+<b>A9-</b><strong>복셀 샌드박스</strong><br>
+<a href="#a9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 복셀 샌드박스" width="90%"></a>
+</td>
+<!-- a9:hero:end -->
+<td width="50%" align="center"></td>
 </tr>
 </table>
 
@@ -106,7 +132,7 @@
 
 ## 🎬 두 가지 영상 제작 모드: Model Engine vs Code Engine
 
-**하나의 스틱맨 디렉터, 두 가지 화면 제작 방식**. A 모드는 영상 생성 모델로 연속적인 장면을 생성하고, B 모드는 코드로 소재를 움직여 레이어 애니메이션을 만듭니다. 두 모드 모두 Agent가 완성 영상까지 자동으로 제작할 수 있으며, 선택한 스타일의 규격을 엄격하게 따릅니다.
+**하나의 스틱맨 디렉터, 두 가지 화면 제작 방식**. A 모드는 영상 생성 모델로 연속적인 장면을 생성하고, B 모드는 코드로 소재를 움직여 레이어 애니메이션을 만듭니다. 두 모드 모두 에이전트가 완성 영상까지 자동으로 제작할 수 있으며, 선택한 스타일의 규격을 엄격하게 따릅니다.
 
 <table>
 <thead>
@@ -145,7 +171,7 @@
 <tr>
 <td align="center" valign="middle"><strong>비용</strong></td>
 <td align="left" valign="middle">영상 생성 모델의 크레딧/포인트를 사용합니다. 영상이 길어질수록 비용과 재생성 부담이 크게 늘어납니다.</td>
-<td align="left" valign="middle">영상 모델 크레딧이 필요하지 않습니다. 기존 Agent 사용 한도와 기본 이미지 생성/TTS 도구를 이용해 로컬에서 렌더링합니다.</td>
+<td align="left" valign="middle">영상 모델 크레딧이 필요하지 않습니다. 기존 에이전트 사용 한도와 기본 이미지 생성/TTS 도구를 이용해 로컬에서 렌더링합니다.</td>
 </tr>
 </tbody>
 </table>
@@ -182,7 +208,7 @@
 
 <strong>공개된 샘플에 최대한 가까운 결과를 원한다면, Codex나 Claude Code처럼 프로그래밍 능력이 뛰어난 AI 도구를 우선 사용하는 것을 권장합니다.</strong>
 
-파일 읽기·쓰기와 터미널 실행이 가능한 다른 Agent에도 설치할 수 있습니다. 다만 모델 성능, 도구 설정, 실행 방식에 따라 최종 결과는 달라질 수 있습니다.
+파일 읽기·쓰기와 터미널 실행이 가능한 다른 에이전트에도 설치할 수 있습니다. 다만 모델 성능, 도구 설정, 실행 방식에 따라 최종 결과는 달라질 수 있습니다.
 
 ### Step 1: Skill 설치
 
@@ -194,6 +220,8 @@ https://github.com/kaomei/stickman-video-director
 
 설치 후 SKILL.md를 읽고 준비가 되었다고 알려 주세요.
 ```
+
+터미널이 더 편하거나 설치 중 시간이 초과되면 [수동 설치 가이드](skills/directing-stickman-videos/references/installation-troubleshooting.md)를 참고할 수 있습니다.
 
 ### Step 2: 스타일과 모드를 고르고, 한마디로 제작 시작
 
@@ -213,8 +241,8 @@ Model Engine(A 모드)을 사용해 다음 주제/원고를 스틱맨 영상으�
 제가 승인한 후, 장면별로 독립적으로 사용할 수 있는 영상 생성 프롬프트를 제공해 주세요.
 ```
 
-- **제작 과정:** 스토리보드 승인 후 직접 생성하거나, Agent가 내장 브라우저로 조작하도록 할 수 있습니다. 먼저 저해상도로 테스트하고, 결과가 만족스러우면 제작과 편집을 이어갑니다.
-- **추천 플랫폼:** 샘플과 비슷한 결과를 원한다면 Google Flow를 권장합니다. 처음 제작할 때는 [X 상세 튜토리얼](https://x.com/CrazyKaomei/status/2102311241046008268)을 참고하세요.
+- **제작 과정:** 스토리보드 승인 후 직접 생성하거나, 에이전트가 내장 브라우저로 조작하도록 할 수 있습니다. 먼저 저해상도로 테스트하고, 결과가 만족스러우면 제작과 편집을 이어갑니다. 생성한 클립은 편집에 사용할 영상 소스이므로 완성본의 한 쇼트와 일대일로 대응할 필요는 없습니다. 이야기와 모델의 기능에 맞춰 길이를 정하고, 편집 과정에서 필요한 부분을 잘라 나누거나 이어 붙입니다.
+- **추천 플랫폼:** 샘플과 비슷한 결과를 원한다면 Google Flow를 권장합니다. 처음 제작할 때는 [X 상세 튜토리얼](https://x.com/AveryRunsAI/status/2124444676937621723?a=ONRkcoLggSVni_b78rQ&s=20)을 참고하세요.
 
 <a id="autopilot-start"></a>
 
@@ -230,12 +258,12 @@ Code Engine(B 모드)을 사용해 다음 주제/글을 흥미로운 스틱맨 �
 승인 후에는 전체 소재 준비, 코드 작성, 로컬 렌더링을 자동으로 완료해 완성 영상을 전달해 주세요.
 ```
 
-- **제작 과정:** 대본과 20초 사운드 샘플을 승인하면 Agent가 선택한 스타일에 맞춰 소재, 애니메이션, 자막과 사운드를 제작하고, 전체 영상을 로컬에서 렌더링해 미리보기를 제공합니다.
+- **제작 과정:** 대본과 20초 사운드 샘플을 승인하면 에이전트가 선택한 스타일에 맞춰 소재, 애니메이션, 자막과 사운드를 제작하고, 전체 영상을 로컬에서 렌더링해 미리보기를 제공합니다.
 - **부분 수정:** 완성 후 화면이나 소리가 마음에 들지 않으면, 승인한 부분은 유지하고 해당 구간만 AI에게 조정하도록 할 수 있습니다.
 
 ### Step 3: 썸네일과 게시용 문구를 한 번에 생성
 
-완성 영상이 만족스럽다면 [썸네일 및 게시 도구 모음](#thumbnail-publishing-kit)을 이어서 제작할 수 있습니다. 다음 문장을 AI에게 보내세요:
+완성 영상이 만족스럽다면 [썸네일 & 게시 키트](#thumbnail-publishing-kit)을 이어서 제작할 수 있습니다. 다음 문장을 AI에게 보내세요:
 
 ```text
 방금 만든 영상의 썸네일과 게시용 문구를 승인한 스타일로 만들어 주세요.
@@ -249,7 +277,7 @@ AI가 스타일에 맞는 썸네일 이미지, 영상 제목, 설명, 고정 댓
 
 ## 🎨 A · Model Engine 스타일 모음
 
-현재 A 모드의 샘플 영상은 [Google Flow](https://flow.google.com/)로 제작했습니다. 다른 영상 생성 플랫폼을 선택해도 됩니다. <strong>Agent에게 자동 제작을 맡기기 전에 계정에 로그인되어 있고 사용 가능한 크레딧이 있는지 확인하세요.</strong>
+현재 A 모드의 샘플 영상은 [Google Flow](https://flow.google.com/)로 제작했습니다. 다른 영상 생성 플랫폼을 선택해도 됩니다. <strong>에이전트에게 자동 제작을 맡기기 전에 계정에 로그인되어 있고 사용 가능한 크레딧이 있는지 확인하세요.</strong>
 
 A1, A2, A3… 순서로 추가하며, 각 스타일에 해당하는 애니메이션 샘플을 소개합니다.
 
@@ -358,30 +386,53 @@ A1, A2, A3… 순서로 추가하며, 각 스타일에 해당하는 애니메이
 
 가는 선의 스틱맨이 정교한 복고풍 손그림 배경에서 움직입니다. 탄력 있는 팔다리와 풍부한 표정, 이어지는 연기로 일상의 작은 사고를 극장 애니메이션 같은 코미디로 풀어냅니다. 세이지 그린과 아이보리에 바랜 붉은색을 조금 더해 시대감을 살립니다.
 
-- **시각적 특징**：흰 원형 얼굴, 굽은 머리카락 두 가닥, 가는 선의 몸을 유지합니다. 잉크 윤곽, 무광 붓질, 소품과의 상호작용, 표현력 있는 장면 전환을 결합합니다.
-- **추천 콘텐츠**：부조리 코미디, 일상의 우화, 반전 이야기, 음악에 맞춘 단편.
+- **화면의 매력**: 흰 원형 얼굴, 굽은 머리카락 두 가닥, 가는 선의 몸을 유지합니다. 잉크 윤곽, 무광 붓질, 소품과의 상호작용, 표현력 있는 장면 전환을 결합합니다.
+- **잘 어울리는 이야기**: 부조리 코미디, 일상의 우화, 반전 이야기, 음악에 맞춘 단편.
 
-| 샘플 1: 구름에게 쫓기다 | 샘플 2: 비 오는 거리 |
+| 예시 1: 구름에게 쫓기다 | 예시 2: 비 오는 거리 |
 |:---:|:---:|
-| <a href="assets/readme/style-7-rubber-hose.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · 러버 호스 애니메이션 · 샘플 1: 구름에게 쫓기다" width="360"></a> | <a href="assets/readme/style-7-rubber-hose-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose-2.gif" alt="A7 · 러버 호스 애니메이션 · 샘플 2: 비 오는 거리" width="360"></a> |
+| <a href="assets/readme/style-7-rubber-hose.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · 러버 호스 애니메이션 · 예시 1: 구름에게 쫓기다" width="360"></a> | <a href="assets/readme/style-7-rubber-hose-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose-2.gif" alt="A7 · 러버 호스 애니메이션 · 예시 2: 비 오는 거리" width="360"></a> |
 | 복고 손그림 거리 · 탄력 있는 캐릭터 연기 | 비 오는 분위기 · 소품 상호작용과 표정 컷 |
 
 ---
 
 <a id="a8"></a>
 
-### A8: 곧 공개…
+### A8: 지브리풍
 
-새로운 Model Engine 특화 스타일을 준비하고 있습니다. [프로젝트에 Star를 누르고](#road-to-10000-stars--creator-ecosystem) 앞으로의 업데이트를 확인해 주세요!
+짙푸른 하늘과 바다, 높이 솟은 뭉게구름, 햇볕에 데워진 돌담이 밝은 손그림 세계를 펼쳐 보입니다. 바닷바람이 빨래를 흔들고 길가의 차양을 들추더니, 배달원의 어깨 가방에서 편지 한 통을 날려 버립니다. 이런 일상의 작은 순간에서 모험이 시작됩니다.
 
+- **시각적 특징**: 섬세한 과슈 배경과 선명한 색면, 햇빛이 만드는 또렷한 그림자가 셀 애니메이션처럼 평면적으로 채색한 인물을 돋보이게 합니다. 스틱맨은 단순한 둥근 얼굴에 눈은 점으로, 팔다리는 가는 선으로 그립니다.
+- **추천 소재**: 여행 이야기, 일상의 작은 모험, 일터 이야기, 상상력을 더한 생활 우화.
+
+| 예시 1: 산속 공방 | 예시 2: 해안가의 배달원 |
+|:---:|:---:|
+| <a href="assets/readme/style-8-graphic-novel-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel-2.gif" alt="A8 · 지브리풍 · 예시 1: 산속 공방" width="360"></a> | <a href="assets/readme/style-8-graphic-novel.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · 지브리풍 · 예시 2: 해안가의 배달원" width="360"></a> |
+| 넓은 산 풍경 · 바람과 밧줄 당기기 | 손으로 그린 해안 거리 · 자전거와 편지 잡기 |
+
+---
+
+<a id="a9"></a>
+
+### A9: 복셀 샌드박스
+
+네모난 머리의 스틱맨이 블록으로 이루어진 세계를 달리고, 뛰어오르고, 장치를 작동시킵니다. 각 행동의 결과가 화면에 드러납니다.
+
+- **시각적 특징**: 하얀 정육면체 머리, 네모난 눈 두 개, 가느다란 검은 팔다리. 빛나는 버섯 숲부터 햇살이 비치는 옥상까지 다양한 배경을 담습니다.
+- **어울리는 소재**: 짧은 모험, 조립 퍼즐, 구조 이야기, 목표가 뚜렷한 게임풍 이야기.
+
+| 샘플 1: 옥상 풍차 | 샘플 2: 버섯 숲에 불을 켜다 |
+|:---:|:---:|
+| <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · 복셀 샌드박스 · 샘플 1: 옥상 풍차" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 복셀 샌드박스 · 샘플 2: 버섯 숲에 불을 켜다" width="360"></a> |
+| 노을빛 옥상 · 손잡이를 돌려 화단에 물을 댄다 | 빛나는 버섯 숲 · 에너지 블록이 길을 밝힌다 |
 
 <a id="b-styles"></a>
 
 ## 🤖 B · Code Engine 스타일 모음
 
-현재 B 모드의 샘플 영상은 모두 Codex로 제작했습니다. 내장된 <strong><code>gpt-image-2</code></strong> 모델로 화면 소재를 생성한 뒤, 코드로 레이어 애니메이션을 구동하고 로컬에서 영상을 렌더링합니다. 다른 Agent에게 자동 제작을 맡기기 전에 <strong>파일 읽기·쓰기와 터미널 실행이 가능하고 필요한 도구 설정이 완료되었는지 확인하세요.</strong>
+현재 B 모드의 샘플 영상은 모두 Codex로 제작했습니다. 내장된 <strong><code>gpt-image-2</code></strong> 모델로 화면 소재를 생성한 뒤, 코드로 레이어 애니메이션을 구동하고 로컬에서 영상을 렌더링합니다. 다른 에이전트에게 자동 제작을 맡기기 전에 <strong>파일 읽기·쓰기와 터미널 실행이 가능하고 필요한 도구 설정이 완료되었는지 확인하세요.</strong>
 
-B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영상 샘플을 소개합니다.
+B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영상 샘플을 소개합니다. 예시 설명에 나오는 Bodi, Fola, Brian, Claire, The Pharaoh 3 등은 해당 예시에 사용한 TTS 음성 이름이며, 원하는 음성을 자유롭게 선택할 수 있습니다.
 
 <a id="b1"></a>
 
@@ -500,9 +551,9 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 좋아하는 아바타를 채널의 진행자로 만들어 보세요. 유명 캐릭터를 사용하려면 허가가 필요합니다. 화면 구석의 진행자가 이야기를 이끌고, 왼쪽의 스틱맨은 그 내용을 작은 상황극으로 보여줍니다. 청구서에 끌려가고 압박감에 납작해지는 모습처럼, 추상적인 개념도 웃음과 기억에 남는 장면으로 바뀝니다.
 
-- **시각적 매력**: 따뜻한 종이 질감, 개성 있는 진행자, 검정과 빨강의 강조 글자. 과장된 무게감과 반동, 소품 변형으로 설명을 시각적 비유로 바꿉니다.
-- **사운드 분위기**: 명료한 내레이션을 중심으로 입 모양, 표정, 자막이 음성을 따라갑니다. 효과음은 동작의 핵심 순간에 맞추고, 잔잔한 음악은 목소리를 가리지 않습니다.
-- **추천 콘텐츠**: 지식 해설, 일상 심리, 생활 속 관찰, 대중문화, 재치 있는 논평.
+- **화면의 매력**: 따뜻한 종이 질감, 개성 있는 진행자, 검정과 빨강의 강조 글자. 과장된 무게감과 반동, 소품 변형으로 설명을 시각적 비유로 바꿉니다.
+- **소리의 설계**: 명료한 내레이션을 중심으로 입 모양, 표정, 자막이 음성을 따라갑니다. 효과음은 동작의 핵심 순간에 맞추고, 잔잔한 음악은 목소리를 가리지 않습니다.
+- **잘 어울리는 이야기**: 지식 해설, 일상 심리, 생활 속 관찰, 대중문화, 재치 있는 논평.
 
 <table width="100%">
   <tr>
@@ -526,22 +577,22 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 <!-- b6:section:start -->
 <a id="b6"></a>
 
-### B6: Dynamic Meme Animation
+### B6: Meme Story Animation
 
 과장된 밈 표정, 자유로운 손그림 선, 부드러운 색으로 기묘한 이야기를 생동감 있는 짧은 애니메이션으로 만듭니다. 넓은 장면은 인물과 소품, 카메라가 움직일 공간을 제공합니다. 이 스타일은 YouTube의 [@RicksClips3000](https://www.youtube.com/@RicksClips3000)(**구독자 약 18만 명**)에서 영감을 받았습니다.
 
-- **화면**: 굵기에 변화가 있는 잉크 선, 무광 채색과 부드러운 빛으로 머리·몸·배경의 손그림 질감을 통일하며, **세로형에서 효과가 더 좋습니다**.
+- **화면의 매력**: 굵기에 변화가 있는 잉크 선, 무광 채색과 부드러운 빛으로 머리·몸·배경의 손그림 질감을 통일하며, **세로형에서 효과가 더 좋습니다**.
 - **움직임**: 가로 추적, 전경과 배경의 시차, 소품 전달과 반응 클로즈업을 이야기에 맞춰 연결하고 동작과 웃음을 읽을 여유를 둡니다.
-- **추천 소재**: 역사의 기이한 사건, 사기 이야기, 부조리 코미디와 반전 단편.
+- **잘 어울리는 이야기**: 역사의 기이한 사건, 사기 이야기, 부조리 코미디와 반전 단편.
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center">샘플 1: 에펠탑을 판 남자</th>
-    <th width="50%" align="center">샘플 2: 1990년대 홍콩 · 파인애플번과 오락실</th>
+    <th width="50%" align="center">예시 1: 에펠탑을 판 남자</th>
+    <th width="50%" align="center">예시 2: 1990년대 홍콩 · 파인애플번과 오락실</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="샘플 1: 에펠탑을 판 남자" width="360"></a></td>
-    <td width="50%" align="center"><a href="assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="샘플 2: 1990년대 홍콩 · 파인애플번과 오락실" width="360"></a></td>
+    <td width="50%" align="center"><a href="assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="예시 1: 에펠탑을 판 남자" width="360"></a></td>
+    <td width="50%" align="center"><a href="assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="예시 2: 1990년대 홍콩 · 파인애플번과 오락실" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">과장된 표정 · 손그림 캐릭터 애니메이션 · 반전 있는 이야기</td>
@@ -560,9 +611,9 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 작은 픽셀로 펼치는 뜻밖의 이야기. 하얀 스틱맨이 망설이고, 버튼을 누르고, 기회를 놓칩니다. “상관없어”라는 한마디가 게임 같은 세상을 바꿔 놓을 수도 있습니다.
 
-- **비주얼**: 선명한 픽셀, 표정이 살아 있는 하얀 캐릭터, 장면마다 달라지는 색감. 흐릿한 확대나 매끈한 벡터로 픽셀 아트를 흉내 내지 않습니다.
-- **이야기 연출**: 캐릭터·소품·배경이 함께 이야기를 이끕니다. 결말에는 짧은 문장, 픽셀 타자음, 작은 움직임, 은은하게 깜빡이는 글자와 음악으로 여운을 남깁니다.
-- **추천 콘텐츠**: 선택에 따라 달라지는 이야기, 아이러니한 인생 교훈, 블랙 코미디, 게임 감성의 따뜻한 우화.
+- **화면의 매력**: 선명한 픽셀, 표정이 살아 있는 하얀 캐릭터, 장면마다 달라지는 색감. 흐릿한 확대나 매끈한 벡터로 픽셀 아트를 흉내 내지 않습니다.
+- **움직임**: 캐릭터·소품·배경이 함께 이야기를 이끕니다. 결말에는 짧은 문장, 픽셀 타자음, 작은 움직임, 은은하게 깜빡이는 글자와 음악으로 여운을 남깁니다.
+- **잘 어울리는 이야기**: 선택에 따라 달라지는 이야기, 아이러니한 인생 교훈, 블랙 코미디, 게임 감성의 따뜻한 우화.
 
 <table width="100%">
   <tr>
@@ -581,9 +632,39 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 <!-- b7:section:end -->
 
+<!-- b8:section:start -->
 <a id="b8"></a>
 
-### B8: 곧 공개…
+### B8: 그리스 신화
+
+나뭇가지가 황금으로 변하고, 저녁 식사는 위기가 됩니다. 이 화풍은 YouTube [@HeyHistorically](https://www.youtube.com/@HeyHistorically)(**구독자 약 165만 명**)에서 영감을 받았습니다. 신전과 정원, 궁전을 배경으로 신의 힘과 인간의 욕망, 운명의 대가를 눈앞에서 펼쳐지는 이야기로 만듭니다.
+
+- **화면의 특징**: 표정이 풍부한 하얀 얼굴, 개성 뚜렷한 신들의 모습, 선명한 셀 셰이딩 명암으로 깊이 있는 신화 세계를 만듭니다.
+- **이야기를 움직이는 연출**: 캐릭터·소품·배경을 독립 레이어로 나누고, 부분 동작과 공간의 깊이를 드러내는 연출, 목적 있는 카메라 움직임으로 이야기를 이끕니다.
+- **추천 콘텐츠**: 그리스 신화, 전설, 권력·운명·선택을 다루는 짧은 이야기.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">예시 1: 미다스와 황금의 손길</th>
+    <th width="50%" align="center">예시 2: 새벽이 없는 왕국</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.24/b8-midas-approved-r3-v1.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="예시 1: 미다스와 황금의 손길" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.24/b8-kingdom-without-dawn.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-greek-mythology.gif" alt="예시 2: 새벽이 없는 왕국" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Myrrdin 내레이션 · 만화풍 캐릭터 애니메이션 · 이야기에 맞춘 효과음</td>
+    <td align="center">캐릭터 보이스 · 공간의 깊이를 살린 연출 · 이야기에 맞춘 효과음</td>
+  </tr>
+</table>
+
+<!-- b8:section:end -->
+
+---
+
+<a id="b9"></a>
+
+### B9: 곧 공개…
 
 새로운 Code Engine 스타일과 코드 애니메이션을 준비하고 있습니다. [프로젝트에 Star를 누르고](#road-to-10000-stars--creator-ecosystem) 앞으로의 업데이트를 확인해 주세요!
 
@@ -594,7 +675,7 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 **아무리 좋은 영상도 먼저 클릭을 받아야 합니다.** 애니메이션을 완성한 뒤 같은 워크플로에서 화풍에 맞는 썸네일, 높은 클릭률을 노리는 제목, 시청자 참여를 유도하는 훅까지 준비하세요.
 
-**Model Engine와 Code Engine** 모두를 위한 통합 마무리 패키지입니다. 영상에서 승인한 캐릭터와 화풍에 맞춰 시각적 훅을 만들고, 바로 게시할 수 있는 YouTube 메타데이터를 함께 제공합니다.
+**Model Engine과 Code Engine** 모두를 위한 통합 마무리 패키지입니다. 영상에서 승인한 캐릭터와 화풍에 맞춰 시각적 훅을 만들고, 바로 게시할 수 있는 YouTube 메타데이터를 함께 제공합니다.
 
 <table width="100%">
   <tr>
@@ -624,7 +705,7 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 *모든 썸네일 콘셉트는 검증된 YouTube 패키징 심리학을 바탕으로 설계합니다. 강렬한 시각적 모순, 명확한 실루엣, 모바일에서도 읽기 쉬운 타이포그래피를 활용합니다.*
 
-### 키트 구성：
+### 키트 구성:
 
 - **썸네일 이미지**: 승인된 캐릭터, 화풍, 색상, 핵심 갈등에 맞춘 가로 16:9 표지 1장. 사용 가능한 이미지 도구와 필요한 비용 승인이 있으면 이미지를 직접 생성합니다.
 - **고클릭률 제목 5종**: 검색 의도, 호기심을 자극하는 정보 격차, 폭넓은 시청자 매력을 고려합니다.
@@ -632,9 +713,9 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 - **고정 댓글 훅**: 영상과 관련된 자연스러운 대화를 이끄는 질문 1개입니다.
 - **게시 전 체크리스트**: 모바일 안전 영역, 대비, 내용의 정확성, 소재 권리 확인 상태를 점검합니다. Content-ID 통과나 수익화 자격은 보장하지 않습니다.
 
-### 실행 방법：
+### 실행 방법:
 
-최종 영상에 만족한다고 확인하면 어시스턴트가 이 선택형 마무리 팩을 제안합니다. 동의하면 계속하고, 건너뛰어도 영상 전달은 늦어지지 않습니다. 프롬프트를 복사할 필요가 없으며 직접 요청할 수도 있습니다：
+최종 영상에 만족한다고 확인하면 어시스턴트가 이 선택형 마무리 팩을 제안합니다. 동의하면 계속하고, 건너뛰어도 영상 전달은 늦어지지 않습니다. 프롬프트를 복사할 필요가 없으며 직접 요청할 수도 있습니다:
 
 ```text
 이 영상의 썸네일 & 게시 키트를 생성해 주세요:
@@ -657,7 +738,7 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 ### Q1. 정말 100% 무료인가요? 숨겨진 비용이 있나요?
 
-네. Stickman Video Director는 MIT 라이선스의 100% 무료 오픈소스 프로젝트입니다. 개인 작업과 상업 프로젝트에 자유롭게 사용할 수 있습니다. 월 $30–$60를 청구하는 독점 SaaS 플랫폼과 달리 이 프로젝트에는 구독료가 없습니다. 연결할 모델에 따라 Google Gemini, Claude, ElevenLabs 같은 외부 API 사용료만 직접 지불하면 됩니다.
+네, Skill 자체는 무료입니다. MIT 라이선스의 오픈소스로 개인 작업과 상업 프로젝트에 모두 사용할 수 있으며, 월 $30–$60의 SaaS와 달리 구독료가 없습니다. 숨겨진 비용은 없지만, 연결하는 서비스에는 각각 요금이 있습니다. AI 에이전트 요금제(Codex, Claude Code 등), 이미지·음성용 외부 API 사용료(Google Gemini, ElevenLabs 등), 그리고 Model Engine(A)에서 Google Flow 같은 플랫폼으로 영상을 생성할 때 드는 크레딧입니다.
 
 <!-- readme:platforms -->
 
@@ -687,28 +768,29 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 ### Q6. 이 영상으로 YouTube와 TikTok에서 수익을 낼 수 있나요?
 
-네, 가능합니다. 얼굴을 드러내지 않는 크리에이터가 걱정하는 부분은 YouTube의 “Reused Content”나 저노력 AI 콘텐츠에 대한 수익 창출 중단 정책입니다. Stickman Video Director는 맞춤형 이야기 구조, 고유한 서사 리듬, 독창적인 시각 연출을 작성하므로 결과물은 완전히 독창적입니다. 수백 개의 채널이 YouTube Partner Program(YPP)을 통해 스틱맨 서사 영상으로 수익을 내고 있습니다.
+네, 영상은 직접 게시하고 수익화할 수 있습니다. 얼굴을 드러내지 않는 크리에이터가 걱정하는 부분은 YouTube의 “Reused Content” 정책입니다. 이 프로젝트는 영상마다 대본, 서사 리듬, 시각 연출을 새로 만들고 소재를 재사용하지 않으며, 이는 재사용 콘텐츠를 판단할 때 중요한 부분입니다. 다만 YouTube Partner Program(YPP)이나 TikTok Creator Rewards Program 승인 여부는 각 플랫폼이 채널 전체를 보고 결정합니다. 자신만의 관점과 목소리를 더하고, 꾸준히 업로드하며, AI 생성 콘텐츠에 관한 각 플랫폼의 규정을 따르세요.
 
 ### Q7. 프로그래밍 지식이나 비싼 GPU가 필요한가요?
 
-직접 코드를 작성하거나 고급 GPU를 구매할 필요는 없습니다. A 모드는 온라인 영상 플랫폼을 이용할 수 있으며, B 모드는 Agent가 코드를 작성하고 로컬에서 렌더링합니다. 컴퓨터 성능이 제작 속도에 영향을 주지만, 결정적인 요인은 아닙니다.
+직접 코드를 작성하거나 고급 GPU를 구매할 필요는 없습니다. A 모드는 온라인 영상 플랫폼을 이용할 수 있으며, B 모드는 에이전트가 코드를 작성하고 로컬에서 렌더링합니다. 컴퓨터 성능이 제작 속도에 영향을 주지만, 결정적인 요인은 아닙니다.
 
 <!-- readme:contribute -->
 
 <a id="road-to-10000-stars--creator-ecosystem"></a>
 
-## ⭐ 20,000 Stars를 향한 여정과 크리에이터 생태계
+## ⭐ 20,000 Stars를 향한 여정
 
-**Star 하나하나가 다음 업데이트의 원동력입니다!** 월 50달러의 SaaS 구독 없이도 1인 크리에이터가 얼굴을 공개하지 않는 채널을 운영할 수 있도록, 100% 무료 오픈 소스 스튜디오를 함께 만들고 있습니다.
+**Star 하나하나가 다음 업데이트의 원동력입니다!** 월 50달러의 SaaS 구독 없이도 1인 크리에이터가 얼굴을 공개하지 않는 채널을 운영할 수 있도록, 무료 오픈 소스 스튜디오를 함께 만들고 있습니다. [프로젝트에 Star를 눌러](https://github.com/kaomei/stickman-video-director) 다음 마일스톤을 함께 열어 주세요.
 
 - [x] **1,000 Stars**: Model Engine + 5가지 핵심 스타일 출시
-- [x] **3,000 Stars**: 클릭 한 번으로 영상을 생성하는 Code Engine 출시
+- [x] **3,000 Stars**: 대본부터 완성 영상까지 자동으로 만드는 Code Engine 출시
 - [x] **6,000 Stars**: 10가지 이상의 고품질 신규 스타일 출시 완료
 - [ ] **🔥 10,000 Stars**:
   - A/B 모드 공용 YouTube 대본 프롬프트 1,000개 이상
-  - [B 오디오 라이브러리](skills/directing-stickman-videos/references/b-audio-library.md): 효과음/전환음 774개 + 배경음악 31곡 + 짧은 징글 85개. B 스타일·장면별 추천, 오프라인 내보내기, 개별 라이선스와 필수 크레딧 포함
+  - [B 오디오 라이브러리](skills/directing-stickman-videos/references/b-audio-library.md): 이미 사용 가능. 효과음/전환음 774개, 배경음악 31곡, 짧은 징글 85개를 라이선스와 함께 바로 쓸 수 있습니다
 - [ ] **20,000 Stars**:
-  - Stickman AI Studio 출시 — 아이디어부터 완성된 영상까지, 전 과정을 자동으로
+  - Channel Autopilot — 채널 주제만 알려 주면 썸네일과 제목까지 갖춘 게시용 영상 일주일 치를 한 번에 제작
+  - Stickman AI Studio 출시 — 오픈소스 데스크톱 앱: 대본을 붙여 넣고 스타일을 고른 뒤, 비주얼 타임라인에서 장면마다 미리 보고 조정해 렌더링. 터미널 불필요
   - 더 많은 놀라움, 함께 기대해요~
 
 <div align="center">
@@ -725,7 +807,7 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 ## 🔮 추가 예정 스타일
 
-얼굴을 공개하지 않는 YouTube 채널에서 가장 많이 요청되는 분야를 위한 새로운 전용 엔진을 훈련하고 있습니다:
+얼굴을 공개하지 않는 YouTube 채널에서 가장 많이 요청되는 분야를 위한 새로운 스타일을 개발하고 있습니다:
 
 - **OverSimplified식 역사와 전설** — 작은 역사 인물, 정복 화살표, 풍자적인 전투 지도
 - **스틱맨 격투와 속도선** — Alan Becker식 역동적인 전투, 무술, 임팩트 프레임
@@ -743,7 +825,7 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 - **스타일 요청**: 시각적 참고 링크 + 다루고 싶은 분야를 보내 주세요.
 - **작품 소개**: 이 도구로 영상을 만드셨나요? 링크를 보내 주시면 이 README와 공식 YouTube 채널에서 소개할 수 있습니다!
 
-🔔 **X에서 [@CrazyKaomei](https://x.com/CrazyKaomei) 를 팔로우하고 매일 영상 제작 워크플로, 자동화 도구, 채널 성장 SOP를 확인하세요.**
+🔔 **X에서 [@AveryRunsAI](https://x.com/AveryRunsAI)를 팔로우하고 최신 튜토리얼, 영상 제작 워크플로, 자동화 도구, 채널 성장 팁을 확인하세요.**
 
 ## 📄 라이선스
 
