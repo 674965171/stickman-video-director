@@ -9,11 +9,14 @@
 [![GitHub Stars](https://img.shields.io/github/stars/kaomei/stickman-video-director?style=flat-square)](https://github.com/kaomei/stickman-video-director/stargazers)
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
-Ubah naskah mentah menjadi video animasi beretensi tinggi dalam hitungan menit — dari 14 gaya visual teruji, lengkap dengan voiceover, gerakan kamera dinamis, dan efek suara.
+**Kirim satu pesan ke agen AI Anda, dapatkan video stickman yang sudah jadi.**<br>
+Naskah, voiceover, subtitle & suara · 17 gaya teruji · Untuk Claude Code, Codex & lainnya
+
+💬 Satu pesan → ✅ Setujui naskah & pratinjau → 🎬 Video jadi
 
 **Tanpa ribet animasi After Effects. Tanpa pajak langganan SaaS $50/bulan. Upload tiap hari tanpa burnout.**
 
-[Panduan Cepat](#quick-start) · [Showcase](#style-gallery) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Komunitas](#community)
+[Panduan Cepat](#quick-start) · [Panduan di X](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Komunitas](#community)
 
 *⭐ Berikan Star pada repositori ini untuk mendapatkan rilis gaya dan fitur terbaru.*
 
@@ -22,83 +25,106 @@ Ubah naskah mentah menjadi video animasi beretensi tinggi dalam hitungan menit �
 <table width="100%">
 <tr>
 <td width="50%" align="center">
-<strong>Hitam Putih Klasik</strong><br>
+<b>A1-</b><strong>Hitam Putih Klasik</strong><br>
 <a href="#a1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif" alt="Animasi stickman hitam putih klasik dengan garis putih di latar hitam" width="90%"></a>
 </td>
 <td width="50%" align="center">
-<strong>Seni Garis Minimalis</strong><br>
+<b>B1-</b><strong>Seni Garis Minimalis</strong><br>
 <a href="#b1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="Video stickman sketsa tangan minimalis dengan karakter ekspresif, teks utama, dan animasi ringan" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>Pop Modern</strong><br>
+<b>A2-</b><strong>Pop Modern</strong><br>
 <a href="#a2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif" alt="Stickman berkupluk merah dengan efek cahaya teknologi modern" width="90%"></a>
 </td>
 <td width="50%" align="center">
-<strong>Gambar Tangan Berwarna</strong><br>
+<b>B2-</b><strong>Gambar Tangan Berwarna</strong><br>
 <a href="#b2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="Video figur stik gambar tangan berwarna: kamar tenang dan pikiran yang mengalir bersama sungai" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>Gua Prasejarah</strong><br>
+<b>A3-</b><strong>Gua Prasejarah</strong><br>
 <a href="#a3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif" alt="Cerita stickman di gua prasejarah dengan kejutan komedi" width="90%"></a>
 </td>
 <!-- b3:hero:start -->
 <td width="50%" align="center">
-<strong>Gaya TV Retro</strong><br>
+<b>B3-</b><strong>Gaya TV Retro</strong><br>
 <a href="#b3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="Misteri fiksi TV pukul 3 pagi dengan karakter putih membulat" width="90%"></a>
 </td>
 <!-- b3:hero:end -->
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>Cerita Hangat</strong><br>
+<b>A4-</b><strong>Cerita Hangat</strong><br>
 <a href="#a4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="Karakter stickman ekspresif di latar keseharian penuh warna" width="90%"></a>
 </td>
 <td width="50%" align="center">
-<strong>Thriller Bertahan Hidup</strong><br>
+<b>B4-</b><strong>Thriller Bertahan Hidup</strong><br>
 <a href="#b4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4 · Thriller Bertahan Hidup" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>Kartun Sejarah</strong><br>
+<b>A5-</b><strong>Kartun Sejarah</strong><br>
 <a href="#style-5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan-hero.gif" alt="Animasi stickman sejarah di Jepang zaman Edo" width="90%"></a>
 </td>
 <!-- b5:hero:start -->
 <td width="50%" align="center">
-<strong>Penjelasan dengan Karakter</strong><br>
+<b>B5-</b><strong>Penjelasan dengan Karakter</strong><br>
 <a href="#b5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="B5 tentang meminta bantuan, dengan pembawa acara animasi dan manusia lidi ekspresif" width="90%"></a>
 </td>
 <!-- b5:hero:end -->
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>Amber Noir</strong><br>
+<b>A6-</b><strong>Amber Noir</strong><br>
 <a href="#a6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="Animasi stickman Amber Noir: karakter berhoodie oranye di kota bercahaya hangat dengan bayangan pekat" width="90%"></a>
 </td>
 <!-- b6:hero:start -->
 <td width="50%" align="center">
-<strong>Dynamic Meme Animation</strong><br>
-<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Dynamic Meme Animation" width="90%"></a>
+<b>B6-</b><strong>Meme Story Animation</strong><br>
+<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
 </td>
 <!-- b6:hero:end -->
 </tr>
 <tr>
 <!-- a7:hero:start -->
 <td width="50%" align="center">
-<strong>Rubber Hose Animation</strong><br>
+<b>A7-</b><strong>Rubber Hose Animation</strong><br>
 <a href="#a7"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · Rubber Hose Animation" width="90%"></a>
 </td>
 <!-- a7:hero:end -->
 <!-- b7:hero:start -->
 <td width="50%" align="center">
-<strong>Teater Piksel</strong><br>
+<b>B7-</b><strong>Teater Piksel</strong><br>
 <a href="#b7"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="B7 · Teater Piksel" width="90%"></a>
 </td>
 <!-- b7:hero:end -->
+</tr>
+<tr>
+<!-- a8:hero:start -->
+<td width="50%" align="center">
+<b>A8-</b><strong>Terinspirasi Ghibli</strong><br>
+<a href="#a8"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · Terinspirasi Ghibli" width="90%"></a>
+</td>
+<!-- a8:hero:end -->
+<!-- b8:hero:start -->
+<td width="50%" align="center">
+<b>B8-</b><strong>Mitologi Yunani</strong><br>
+<a href="#b8"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="B8 · Mitologi Yunani" width="90%"></a>
+</td>
+<!-- b8:hero:end -->
+</tr>
+<tr>
+<!-- a9:hero:start -->
+<td width="50%" align="center">
+<b>A9-</b><strong>Dunia Sandbox Voxel</strong><br>
+<a href="#a9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Dunia Sandbox Voxel" width="90%"></a>
+</td>
+<!-- a9:hero:end -->
+<td width="50%" align="center"></td>
 </tr>
 </table>
 
@@ -106,7 +132,7 @@ Ubah naskah mentah menjadi video animasi beretensi tinggi dalam hitungan menit �
 
 ## 🎬 Dua mode pembuatan video: Model Engine vs Code Engine
 
-**Satu sutradara stickman, dua cara membuat visual**: Mode A menggunakan model video untuk menghasilkan adegan yang berkesinambungan, sedangkan mode B menggerakkan aset dengan kode untuk membuat animasi berlapis. Keduanya mendukung produksi otomatis oleh Agent hingga menjadi video utuh, dengan tetap mengikuti standar gaya yang dipilih secara ketat.
+**Satu sutradara stickman, dua cara membuat visual**: Mode A menggunakan model video untuk menghasilkan adegan yang berkesinambungan, sedangkan mode B menggerakkan aset dengan kode untuk membuat animasi berlapis. Keduanya mendukung produksi otomatis oleh agen AI hingga menjadi video utuh, dengan tetap mengikuti standar gaya yang dipilih secara ketat.
 
 <table>
 <thead>
@@ -145,7 +171,7 @@ Ubah naskah mentah menjadi video animasi beretensi tinggi dalam hitungan menit �
 <tr>
 <td align="center" valign="middle"><strong>Biaya</strong></td>
 <td align="left" valign="middle">Menghabiskan kredit/poin pembuatan dari model video; video yang lebih panjang meningkatkan biaya dan beban pembuatan ulang secara signifikan.</td>
-<td align="left" valign="middle">Tidak memerlukan kredit model video; rendering dilakukan secara lokal dengan kuota Agent yang sudah Anda miliki serta alat gambar/TTS dasar.</td>
+<td align="left" valign="middle">Tidak memerlukan kredit model video; rendering dilakukan secara lokal dengan kuota agen yang sudah Anda miliki serta alat gambar/TTS dasar.</td>
 </tr>
 </tbody>
 </table>
@@ -182,7 +208,7 @@ Belum menentukan gaya? Di bawah ini tersedia penjelasan setiap gaya, topik yang 
 
 <strong>Untuk hasil yang sedekat mungkin dengan contoh yang ditampilkan, kami menyarankan alat AI dengan kemampuan pemrograman yang kuat, seperti Codex atau Claude Code.</strong>
 
-Skill ini juga dapat dipasang pada Agent lain yang mampu membaca/menulis file dan menjalankan perintah terminal. Namun, hasilnya bisa berbeda karena kemampuan model, konfigurasi alat, dan cara eksekusinya tidak sama.
+Skill ini juga dapat dipasang pada agen AI lain yang mampu membaca/menulis file dan menjalankan perintah terminal. Namun, hasilnya bisa berbeda karena kemampuan model, konfigurasi alat, dan cara eksekusinya tidak sama.
 
 ### Step 1: Pasang Skill
 
@@ -194,6 +220,8 @@ https://github.com/kaomei/stickman-video-director
 
 Setelah pemasangan berhasil, baca SKILL.md dan beri tahu saya bahwa Anda sudah siap.
 ```
+
+Jika Anda lebih suka terminal atau instalasi kehabisan waktu, Anda bisa melihat [panduan instalasi manual](skills/directing-stickman-videos/references/installation-troubleshooting.md).
 
 ### Step 2: Pilih gaya dan mode, lalu mulai dengan satu permintaan
 
@@ -213,8 +241,8 @@ Berikan struktur cerita, arah desain suara, dan storyboard terlebih dahulu;
 setelah saya menyetujuinya, berikan prompt pembuatan video per adegan yang dapat digunakan secara mandiri.
 ```
 
-- **Alur produksi:** Setelah storyboard disetujui, Anda dapat membuat video secara manual atau meminta Agent mengoperasikan browser bawaan. Uji dahulu dengan resolusi rendah; jika hasilnya sesuai, lanjutkan produksi dan penyuntingan hingga menjadi video utuh.
-- **Platform yang disarankan:** Gunakan Google Flow agar hasilnya lebih mendekati contoh. Untuk produksi pertama, lihat [tutorial lengkap di X](https://x.com/CrazyKaomei/status/2102311241046008268).
+- **Alur produksi:** Setelah storyboard disetujui, Anda dapat membuat video secara manual atau meminta agen mengoperasikan browser bawaan. Uji dahulu dengan resolusi rendah; jika hasilnya sesuai, lanjutkan produksi dan penyuntingan hingga menjadi video utuh. Klip yang dihasilkan adalah bahan untuk penyuntingan, bukan berarti satu klip harus menjadi satu shot utuh dalam video akhir. Tentukan durasinya sesuai cerita dan kemampuan model, lalu pangkas, bagi, dan gabungkan klip saat menyunting.
+- **Platform yang disarankan:** Gunakan Google Flow agar hasilnya lebih mendekati contoh. Untuk produksi pertama, lihat [tutorial lengkap di X](https://x.com/AveryRunsAI/status/2124444676937621723?a=ONRkcoLggSVni_b78rQ&s=20).
 
 <a id="autopilot-start"></a>
 
@@ -230,7 +258,7 @@ Periksa dahulu lingkungan pembuatan gambar dan penggabungan video lokal, lalu be
 setelah disetujui, selesaikan seluruh persiapan aset, penulisan kode, dan rendering lokal secara otomatis, lalu serahkan video utuhnya.
 ```
 
-- **Alur produksi:** Setelah naskah dan contoh 20 detik dengan suara disetujui, Agent akan menyiapkan aset, animasi, subtitle, dan suara secara otomatis sesuai gaya yang dipilih, lalu merender video utuh secara lokal dan menyediakan pratinjau.
+- **Alur produksi:** Setelah naskah dan contoh 20 detik dengan suara disetujui, agen akan menyiapkan aset, animasi, subtitle, dan suara secara otomatis sesuai gaya yang dipilih, lalu merender video utuh secara lokal dan menyediakan pratinjau.
 - **Penyesuaian bagian tertentu:** Jika visual atau suara belum sesuai, minta AI menyesuaikan bagian terkait saja sambil mempertahankan bagian yang sudah disetujui.
 
 ### Step 3: Buat thumbnail dan teks publikasi dengan satu permintaan
@@ -249,7 +277,7 @@ AI akan membuat gambar thumbnail, judul video, deskripsi, dan teks komentar ters
 
 ## 🎨 Ikhtisar A · Model Engine
 
-Contoh mode A saat ini dibuat dengan [Google Flow](https://flow.google.com/); Anda juga dapat memilih platform pembuatan video lain. <strong>Sebelum menyerahkan produksi otomatis kepada Agent, pastikan akun sudah masuk dan memiliki kuota yang tersedia.</strong>
+Contoh mode A saat ini dibuat dengan [Google Flow](https://flow.google.com/); Anda juga dapat memilih platform pembuatan video lain. <strong>Sebelum menyerahkan produksi otomatis kepada agen, pastikan akun sudah masuk dan memiliki kuota yang tersedia.</strong>
 
 Gaya diperbarui dengan penomoran A1, A2, A3… Setiap gaya menampilkan contoh animasi yang sesuai.
 
@@ -358,8 +386,8 @@ Bagaimana jika saat bangun, semua barang sepuluh ribu kali lebih murah? Inspiras
 
 Figur stik bergaris tipis tampil di latar retro yang digambar dengan rinci. Gerakan lentur, ekspresi kuat, dan akting berkesinambungan mengubah kejadian sehari-hari menjadi komedi teatrikal. Warna hijau sage, gading, dan sedikit merah pudar menjaga nuansa lawas.
 
-- **Ciri visual**：Wajah bulat putih, dua helai rambut melengkung, dan tubuh garis tipis yang konsisten; kontur tinta, tekstur cat matte, interaksi properti, dan penyuntingan ekspresif.
-- **Cocok untuk**：Komedi absurd, fabel keseharian, cerita dengan kejutan, dan film pendek mengikuti musik.
+- **Tampilannya**: Wajah bulat putih, dua helai rambut melengkung, dan tubuh garis tipis yang konsisten; kontur tinta, tekstur cat matte, interaksi properti, dan penyuntingan ekspresif.
+- **Cocok untuk**: Komedi absurd, fabel keseharian, cerita dengan kejutan, dan film pendek mengikuti musik.
 
 | Contoh 1: Dikejar awan | Contoh 2: Jalanan saat hujan |
 |:---:|:---:|
@@ -370,18 +398,41 @@ Figur stik bergaris tipis tampil di latar retro yang digambar dengan rinci. Gera
 
 <a id="a8"></a>
 
-### A8: Segera hadir…
+### A8: Terinspirasi Ghibli
 
-Gaya Model Engine yang baru sedang disiapkan. [Beri Star pada proyek ini](#road-to-10000-stars--creator-ecosystem) untuk mengikuti pembaruan selanjutnya!
+Langit dan laut yang biru pekat, awan kumulus yang menjulang, serta dinding batu yang dihangatkan matahari membentuk dunia cerah yang dilukis dengan tangan. Angin laut mengibaskan jemuran dan mengangkat kanopi di sepanjang jalan, lalu menerbangkan sepucuk surat dari tas selempang si kurir. Petualangan kecil pun berawal dari detail sehari-hari seperti ini.
 
+- **Ciri visual**: Latar yang dilukis dengan cat guas, bidang warna yang kaya, dan bayangan matahari yang tegas menonjolkan karakter dengan pewarnaan datar khas animasi sel. Tokoh stickman tetap sederhana dengan wajah bulat, mata berupa titik, serta lengan dan kaki dari garis tipis.
+- **Cocok untuk**: Kisah perjalanan, petualangan sehari-hari, cerita tentang pekerjaan, dan dongeng dengan sentuhan fantasi.
+
+| Contoh 1: Bengkel Pegunungan | Contoh 2: Kurir Pesisir |
+|:---:|:---:|
+| <a href="assets/readme/style-8-graphic-novel-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel-2.gif" alt="A8 · Terinspirasi Ghibli · Contoh 1: Bengkel Pegunungan" width="360"></a> | <a href="assets/readme/style-8-graphic-novel.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · Terinspirasi Ghibli · Contoh 2: Kurir Pesisir" width="360"></a> |
+| Pemandangan pegunungan · Angin dan tarikan tali | Jalan pesisir yang dilukis · Bersepeda dan menangkap surat |
+
+---
+
+<a id="a9"></a>
+
+### A9: Dunia Sandbox Voxel
+
+Tokoh berkepala kubus berlari, melompat, dan mengoperasikan mekanisme di dunia yang tersusun dari balok. Hasil setiap aksi terlihat di layar.
+
+- **Ciri visual**: Kepala kubus putih, dua mata persegi, dan lengan serta kaki hitam yang ramping, dengan latar dari hutan jamur bercahaya hingga atap yang disinari matahari.
+- **Cocok untuk**: Petualangan pendek, teka-teki membangun, penyelamatan, dan cerita ala gim dengan tujuan jelas.
+
+| Contoh 1: Kincir Angin di Atap | Contoh 2: Menyalakan Lampu di Hutan Jamur |
+|:---:|:---:|
+| <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · Dunia Sandbox Voxel · Contoh 1: Kincir Angin di Atap" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Dunia Sandbox Voxel · Contoh 2: Menyalakan Lampu di Hutan Jamur" width="360"></a> |
+| Atap saat senja · Engkol mengalirkan air ke petak bunga | Hutan jamur bercahaya · Blok energi menerangi jalan |
 
 <a id="b-styles"></a>
 
 ## 🤖 Ikhtisar B · Code Engine
 
-Semua contoh mode B saat ini dibuat dengan Codex: model bawaan <strong><code>gpt-image-2</code></strong> menghasilkan aset visual, lalu kode menggerakkan animasi berlapis dan merender video secara lokal. Sebelum menyerahkan produksi otomatis kepada Agent lain, <strong>pastikan Agent tersebut mampu membaca/menulis file dan menjalankan perintah terminal, serta semua alat yang dibutuhkan sudah dikonfigurasi.</strong>
+Semua contoh mode B saat ini dibuat dengan Codex: model bawaan <strong><code>gpt-image-2</code></strong> menghasilkan aset visual, lalu kode menggerakkan animasi berlapis dan merender video secara lokal. Sebelum menyerahkan produksi otomatis kepada agen AI lain, <strong>pastikan agen tersebut mampu membaca/menulis file dan menjalankan perintah terminal, serta semua alat yang dibutuhkan sudah dikonfigurasi.</strong>
 
-Gaya diperbarui dengan penomoran B1, B2, B3… Setiap gaya menampilkan contoh video utuh yang sesuai.
+Gaya diperbarui dengan penomoran B1, B2, B3… Setiap gaya menampilkan contoh video utuh yang sesuai. Nama seperti Bodi, Fola, Brian, Claire, dan The Pharaoh 3 pada keterangan contoh adalah suara text-to-speech yang dipakai di video tersebut; Anda bisa memilih suara apa pun.
 
 <a id="b1"></a>
 
@@ -468,7 +519,7 @@ Seperti tak sengaja menemukan siaran aneh larut malam. Terinspirasi oleh [@Bradi
 
 ### B4: Thriller Bertahan Hidup
 
-Hitung mundur. Telepon larut malam. Aturan yang tak boleh dilanggar. Terinspirasi oleh [@BeanieSurvives](https://www.youtube.com/@BeanieSurvives) di YouTube (**bertambah 100 ribu subscriber dalam 3 minggu**), tempat biasa berubah menjadi jebakan. Kepala putih bulat, sarung tangan putih, dan kontras tajam membawa tokoh sederhana ke dunia yang meresahkan.
+Hitung mundur. Telepon larut malam. Aturan yang tak boleh dilanggar. Dalam dunia yang terinspirasi oleh [@BeanieSurvives](https://www.youtube.com/@BeanieSurvives) di YouTube (**bertambah 100 ribu subscriber dalam 3 minggu**), tempat biasa berubah menjadi jebakan. Kepala putih bulat, sarung tangan putih, dan kontras tajam membawa tokoh sederhana ke dunia yang meresahkan.
 
 - **Tampilannya**: Pembuka setengah berbayang, close-up mengusik, ancaman muncul dari gelap. Perubahan ekspresi, cahaya, dan benda membangun ketegangan tanpa menjelaskan setiap gambar.
 - **Suara**: Brian menarik perhatian sejak awal. Ambiens pelan yang terus mengalir menopang ketegangan; efek sesuai cerita membuat bahaya terdengar tanpa menutupi narasi.
@@ -498,10 +549,10 @@ Hitung mundur. Telepon larut malam. Aturan yang tak boleh dilanggar. Terinspiras
 
 ### B5: Penjelasan dengan Karakter
 
-Jadikan avatar favorit Anda pembawa acara di kanal Anda; penggunaan karakter terkenal memerlukan izin. Sang pembawa acara bercerita di sudut layar, sementara manusia lidi di sebelah kiri memperagakan idenya — diseret tagihan, tergencet tekanan, atau terjebak dalam lelucon visual. Konsep abstrak pun jadi lucu dan mudah diingat.
+Jadikan avatar favorit Anda pembawa acara di channel Anda; penggunaan karakter terkenal memerlukan izin. Sang pembawa acara bercerita di sudut layar, sementara manusia lidi di sebelah kiri memperagakan idenya — diseret tagihan, tergencet tekanan, atau terjebak dalam lelucon visual. Konsep abstrak pun jadi lucu dan mudah diingat.
 
-- **Tampilan**: Tekstur kertas hangat, pembawa acara yang khas, serta teks penekanan hitam dan merah. Bobot berlebihan, gerak memantul, dan properti yang berubah bentuk menjadikan penjelasan sebagai metafora visual.
-- **Suasana audio**: Narasi yang jelas memimpin cerita, dengan gerak bibir, ekspresi, dan takarir mengikuti suara. Efek suara tepat di momen aksi, sementara musik ringan tidak menutupi narasi.
+- **Tampilannya**: Tekstur kertas hangat, pembawa acara yang khas, serta teks penekanan hitam dan merah. Bobot berlebihan, gerak memantul, dan properti yang berubah bentuk menjadikan penjelasan sebagai metafora visual.
+- **Suara**: Narasi yang jelas memimpin cerita, dengan gerak bibir, ekspresi, dan takarir mengikuti suara. Efek suara tepat di momen aksi, sementara musik ringan tidak menutupi narasi.
 - **Cocok untuk**: Video penjelasan, psikologi sehari-hari, pengamatan kehidupan, budaya pop, dan komentar jenaka.
 
 <table width="100%">
@@ -526,11 +577,11 @@ Jadikan avatar favorit Anda pembawa acara di kanal Anda; penggunaan karakter ter
 <!-- b6:section:start -->
 <a id="b6"></a>
 
-### B6: Dynamic Meme Animation
+### B6: Meme Story Animation
 
 Ekspresi meme yang berlebihan, garis gambar tangan yang lepas, dan warna lembut menghidupkan kisah unik menjadi animasi pendek. Gaya visualnya terinspirasi oleh [@RicksClips3000](https://www.youtube.com/@RicksClips3000) di YouTube (**sekitar 180 ribu subscriber**). Latar yang luas memberi ruang gerak bagi tokoh, properti, dan kamera.
 
-- **Visual**: Garis tinta dengan ketebalan bervariasi, cat matte, dan pencahayaan lembut menjaga keselarasan gaya gambar tangan pada kepala, tubuh, dan latar; **hasilnya lebih baik dalam format vertikal**.
+- **Tampilannya**: Garis tinta dengan ketebalan bervariasi, cat matte, dan pencahayaan lembut menjaga keselarasan gaya gambar tangan pada kepala, tubuh, dan latar; **hasilnya lebih baik dalam format vertikal**.
 - **Gerak**: Pelacakan menyamping, kedalaman berlapis, penyerahan benda, dan close-up reaksi mengikuti cerita, dengan jeda agar setiap aksi dan lelucon terbaca.
 - **Cocok untuk**: Keanehan sejarah, kisah penipuan, komedi absurd, dan cerita pendek dengan kejutan di akhir.
 
@@ -560,18 +611,18 @@ Ekspresi meme yang berlebihan, garis gambar tangan yang lepas, dan warna lembut 
 
 Piksel kecil, konsekuensi besar. Karakter stik putih mengubah pilihan sehari-hari menjadi dunia permainan kecil, tempat satu tombol, kesempatan yang terlewat, atau ucapan “terserah” bisa mengubah segalanya.
 
-- **Identitas visual**: Seni piksel yang tajam, karakter putih yang ekspresif, dan palet sesuai adegan—tanpa pembesaran buram atau tiruan vektor yang terlalu halus.
-- **Cerita lewat gerak**: Karakter, benda, dan latar menghidupkan cerita. Renungan penutup, ketikan retro, gerakan kecil, teks yang berpendar lembut, dan musik yang pas meninggalkan kesan mendalam.
+- **Tampilannya**: Seni piksel yang tajam, karakter putih yang ekspresif, dan palet sesuai adegan—tanpa pembesaran buram atau tiruan vektor yang terlalu halus.
+- **Gerak**: Karakter, benda, dan latar menghidupkan cerita. Renungan penutup, ketikan retro, gerakan kecil, teks yang berpendar lembut, dan musik yang pas meninggalkan kesan mendalam.
 - **Cocok untuk**: Cerita tentang pilihan, pelajaran hidup yang ironis, komedi gelap, dan kisah menyentuh dengan nuansa permainan.
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center">Contoh 1: apa jadinya kalau kamu selalu bilang “terserah”?</th>
-    <th width="50%" align="center">Contoh 2: jangan percepat hidupmu</th>
+    <th width="50%" align="center">Contoh 1: Apa jadinya kalau kamu selalu bilang “terserah”?</th>
+    <th width="50%" align="center">Contoh 2: Jangan percepat hidupmu</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="assets/readme/b7-pixel-theater-opening.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="Contoh 1: apa jadinya kalau kamu selalu bilang “terserah”?" width="360"></a></td>
-    <td width="50%" align="center"><a href="assets/readme/b7-fast-forward-excerpt.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-fast-forward-excerpt.gif" alt="Contoh 2: jangan percepat hidupmu" width="360"></a></td>
+    <td width="50%" align="center"><a href="assets/readme/b7-pixel-theater-opening.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="Contoh 1: Apa jadinya kalau kamu selalu bilang “terserah”?" width="360"></a></td>
+    <td width="50%" align="center"><a href="assets/readme/b7-fast-forward-excerpt.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-fast-forward-excerpt.gif" alt="Contoh 2: Jangan percepat hidupmu" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Animasi karakter piksel · Musik dan efek suara bernuansa gim</td>
@@ -581,9 +632,39 @@ Piksel kecil, konsekuensi besar. Karakter stik putih mengubah pilihan sehari-har
 
 <!-- b7:section:end -->
 
+<!-- b8:section:start -->
 <a id="b8"></a>
 
-### B8: Segera hadir…
+### B8: Mitologi Yunani
+
+Sebuah ranting berubah menjadi emas, lalu makan malam berubah menjadi krisis. Gaya visualnya terinspirasi dari [@HeyHistorically](https://www.youtube.com/@HeyHistorically) di YouTube (**sekitar 1,65 juta subscriber**). Di kuil, halaman, dan istana, kekuatan para dewa, hasrat manusia, dan harga takdir menjadi kisah yang terlihat hidup di depan mata.
+
+- **Identitas visual**: Wajah putih yang ekspresif, tampilan dewa yang khas, serta cahaya dan bayangan cel shading yang tegas membangun dunia mitologi yang berdimensi.
+- **Cerita dalam gerak**: Karakter, properti, dan latar bergerak pada layer terpisah. Gerakan kecil, pengungkapan kedalaman ruang, dan kamera yang terarah membawa cerita maju.
+- **Cocok untuk**: Mitos Yunani, legenda, serta cerita pendek tentang kekuasaan, takdir, dan pilihan sulit.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Contoh 1: Midas dan Sentuhan Emas</th>
+    <th width="50%" align="center">Contoh 2: Kerajaan Tanpa Fajar</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.24/b8-midas-approved-r3-v1.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="Contoh 1: Midas dan Sentuhan Emas" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.24/b8-kingdom-without-dawn.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-greek-mythology.gif" alt="Contoh 2: Kerajaan Tanpa Fajar" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Narasi Myrrdin · Animasi karakter kartun · Efek suara pendukung cerita</td>
+    <td align="center">Suara karakter · Pengungkapan ruang lewat kedalaman gambar · Efek suara pendukung cerita</td>
+  </tr>
+</table>
+
+<!-- b8:section:end -->
+
+---
+
+<a id="b9"></a>
+
+### B9: Segera hadir…
 
 Gaya Code Engine dan animasi berbasis kode yang baru sedang disiapkan. [Beri Star pada proyek ini](#road-to-10000-stars--creator-ecosystem) untuk mengikuti pembaruan selanjutnya!
 
@@ -657,7 +738,7 @@ Buat Kit Thumbnail & Publikasi untuk video ini:
 
 ### Q1. Apakah ini benar-benar 100% gratis? Ada biaya tersembunyi?
 
-Ya. Stickman Video Director 100% gratis dan open source dengan lisensi MIT. Anda bebas menggunakannya untuk proyek pribadi maupun komersial. Berbeda dari platform SaaS tertutup yang mengenakan US$30–60/bulan, proyek ini tidak memiliki biaya langganan. Anda hanya membayar penggunaan API pihak ketiga sendiri, seperti Google Gemini, Claude, atau ElevenLabs, sesuai model yang Anda hubungkan.
+Ya, Skill-nya sendiri gratis: open source dengan lisensi MIT, bisa dipakai untuk proyek pribadi maupun komersial, dan tanpa biaya langganan, berbeda dari alat SaaS yang mengenakan US$30–60/bulan. Tidak ada biaya tersembunyi, tetapi layanan yang Anda hubungkan memiliki biayanya sendiri: paket agen AI Anda (seperti Codex atau Claude Code), penggunaan API pihak ketiga untuk gambar atau suara (seperti Google Gemini atau ElevenLabs), serta, di Model Engine (A), kredit pembuatan video di platform seperti Google Flow.
 
 <!-- readme:platforms -->
 
@@ -669,9 +750,9 @@ Ya. Stickman Video Director 100% gratis dan open source dengan lisensi MIT. Anda
 
 ### Q3. Alat apa yang direkomendasikan? Apakah harus memakai model pembuat gambar tertentu?
 
-Agar hasilnya mendekati demo, **gunakan Google Flow untuk membuat klip di Mode A dan Codex untuk membuat video lengkap di Mode B.** Semua demo Mode B dibuat dengan Codex. Jelaskan hasil yang Anda inginkan dengan bahasa sehari-hari, lalu agen akan menulis kode dan merender video secara lokal.
+Agar hasilnya mendekati demo, **gunakan Google Flow untuk membuat klip di mode A dan Codex untuk membuat video lengkap di mode B.** Semua demo mode B dibuat dengan Codex. Jelaskan hasil yang Anda inginkan dengan bahasa sehari-hari, lalu agen akan menulis kode dan merender video secara lokal.
 
-**Anda bebas memilih model pembuat gambar.** Aset visual untuk demo Mode B dibuat dengan alat pembuat gambar bawaan Codex tanpa perlu API pembuatan gambar terpisah. Anda juga bisa memakai Claude Code atau agen lain yang dapat membaca dan menulis file serta menjalankan perintah di terminal, dengan alat pembuat gambar dan sulih suara pilihan Anda. Buat dulu cuplikan pendek dengan audio untuk memeriksa gaya visual, subtitle, dan suara sebelum mengerjakan video lengkap.
+**Anda bebas memilih model pembuat gambar.** Aset visual untuk demo mode B dibuat dengan alat pembuat gambar bawaan Codex tanpa perlu API pembuatan gambar terpisah. Anda juga bisa memakai Claude Code atau agen lain yang dapat membaca dan menulis file serta menjalankan perintah di terminal, dengan alat pembuat gambar dan sulih suara pilihan Anda. Buat dulu cuplikan pendek dengan audio untuk memeriksa gaya visual, subtitle, dan suara sebelum mengerjakan video lengkap.
 
 ### Q4. Bisakah saya membuat video tanpa naskah yang sudah jadi?
 
@@ -687,28 +768,29 @@ Alat AI tradisional hanya mengubah teks menjadi ilustrasi harfiah. Stickman Vide
 
 ### Q6. Bisakah video ini dimonetisasi di YouTube dan TikTok?
 
-Ya, tentu saja. Salah satu kekhawatiran utama kreator tanpa wajah adalah kebijakan demonetisasi YouTube untuk “Reused Content” atau konten AI minim usaha. Karena Stickman Video Director menulis alur cerita khusus, ritme narasi unik, dan penataan visual orisinal, hasil Anda sepenuhnya orisinal. Ratusan channel berhasil memonetisasi video naratif stickman melalui YouTube Partner Program (YPP).
+Ya, video ini milik Anda untuk dipublikasikan dan dimonetisasi. Salah satu kekhawatiran utama kreator tanpa wajah adalah kebijakan “Reused Content” YouTube. Setiap video mendapat naskah, ritme, dan penataan visualnya sendiri tanpa memakai ulang materi yang sudah ada, dan justru hal inilah yang dinilai oleh kebijakan tersebut. Meski begitu, persetujuan YouTube Partner Program (YPP) atau TikTok Creator Rewards Program tetap diputuskan oleh masing-masing platform berdasarkan channel Anda secara keseluruhan: tambahkan ide dan suara Anda sendiri, unggah secara konsisten, dan ikuti aturan setiap platform tentang konten buatan AI.
 
 ### Q7. Apakah saya perlu bisa coding atau memiliki GPU mahal?
 
-Anda tidak perlu menulis kode sendiri atau membeli GPU kelas atas. Mode A dapat menggunakan platform video online; pada mode B, Agent menulis kode dan melakukan rendering secara lokal. Kinerja komputer memengaruhi kecepatan produksi, tetapi bukan faktor penentu.
+Anda tidak perlu menulis kode sendiri atau membeli GPU kelas atas. Mode A dapat menggunakan platform video online; pada mode B, agen menulis kode dan melakukan rendering secara lokal. Kinerja komputer memengaruhi kecepatan produksi, tetapi bukan faktor penentu.
 
 <!-- readme:contribute -->
 
 <a id="road-to-10000-stars--creator-ecosystem"></a>
 
-## ⭐ Menuju 20,000 Stars dan ekosistem kreator
+## ⭐ Menuju 20,000 Stars
 
-**Setiap Star mendukung rilisan berikutnya!** Bersama-sama, kita membangun studio 100% gratis dan open source untuk membantu kreator solo mengelola channel tanpa tampil di kamera, tanpa langganan SaaS seharga US$ 50/bulan.
+**Setiap Star mendukung rilisan berikutnya!** Bersama-sama, kita membangun studio gratis dan open source untuk membantu kreator solo mengelola channel tanpa tampil di kamera, tanpa langganan SaaS seharga US$ 50/bulan. [Beri Star pada proyek ini](https://github.com/kaomei/stickman-video-director) untuk membantu membuka tahap berikutnya.
 
 - [x] **1,000 Stars**: Model Engine + 5 gaya visual inti telah dirilis
-- [x] **3,000 Stars**: Code Engine untuk membuat video dalam satu klik telah dirilis
+- [x] **3,000 Stars**: Code Engine untuk membuat video dari naskah hingga jadi telah dirilis
 - [x] **6,000 Stars**: Lebih dari 10 gaya visual baru berkualitas tinggi telah dirilis
 - [ ] **🔥 10,000 Stars**:
   - Koleksi 1,000+ prompt naskah YouTube untuk mode A dan B
-  - [Pustaka audio B](skills/directing-stickman-videos/references/b-audio-library.md): 774 SFX/transisi + 31 musik latar + 85 jingle singkat, dengan rekomendasi gaya/adegan B, ekspor offline, lisensi per aset dan atribusi wajib
+  - [Pustaka audio B](skills/directing-stickman-videos/references/b-audio-library.md): sudah tersedia — 774 SFX/transisi, 31 musik latar, dan 85 jingle singkat, berlisensi dan siap dipakai
 - [ ] **20,000 Stars**:
-  - luncurkan Stickman AI Studio — dari ide hingga video siap tayang, serba otomatis
+  - Channel Autopilot — sebutkan niche channel Anda, lalu dapatkan video siap tayang untuk satu minggu, lengkap dengan thumbnail dan judul, sekaligus
+  - Peluncuran Stickman AI Studio — aplikasi desktop open source: tempel naskah, pilih gaya, pratinjau dan sesuaikan setiap adegan di linimasa visual, lalu render. Tanpa terminal
   - Kejutan lainnya menanti — yuk, kita nantikan bersama
 
 <div align="center">
@@ -725,7 +807,7 @@ Anda tidak perlu menulis kode sendiri atau membeli GPU kelas atas. Mode A dapat 
 
 ## 🔮 Gaya visual yang direncanakan
 
-Kami sedang melatih mesin khusus baru untuk niche YouTube tanpa tampil di kamera yang paling banyak diminta:
+Kami sedang mengembangkan gaya baru untuk niche YouTube tanpa tampil di kamera yang paling banyak diminta:
 
 - **Sejarah dan legenda ala OverSimplified** — Tokoh sejarah mungil, panah penaklukan, dan peta pertempuran satiris
 - **Pertarungan stickman dan garis kecepatan** — Pertarungan dinamis ala Alan Becker, bela diri, dan frame benturan
@@ -743,7 +825,7 @@ Punya ide gaya atau ingin ditampilkan? Bergabunglah dengan [komunitas Telegram k
 - **Minta gaya**: kirim tautan referensi visual + niche yang ingin Anda bahas.
 - **Tampilkan karya**: sudah membuat video dengan alat ini? Kirim tautannya untuk ditampilkan di README ini dan channel YouTube resmi kami!
 
-🔔 **Ikuti [@CrazyKaomei](https://x.com/CrazyKaomei) di X untuk alur produksi video harian, alat otomatisasi, dan SOP pertumbuhan channel.**
+🔔 **Ikuti [@AveryRunsAI](https://x.com/AveryRunsAI) di X untuk tutorial terbaru, alur produksi video, alat otomatisasi, dan tips pertumbuhan channel.**
 
 ## 📄 Lisensi
 

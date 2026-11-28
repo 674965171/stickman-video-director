@@ -6,6 +6,24 @@
 >
 > Older entries keep the mode names used at the time: **A · Director** is now **A · Model Engine**, and **B · Autopilot** is now **B · Code Engine**.
 
+## 2026-11-27 — A5 and A6 guidance (v2026.11.27.2)
+
+- A5 uses the approved first sample's character design and adapts clothing, props, and settings to each period.
+- A6 uses the showcase as a style reference. Build a new opening frame from the script when needed, then generate the shot from that frame.
+- The chat style picker recognizes the former B5 name Character Explainer and the former B6 name Dynamic Meme Animation.
+- Updated workflow and README checks to match the current public documentation and gallery.
+
+## 2026-11-22 — Installation fixes (v2026.11.22)
+
+- Code Engine diagnostics report missing `sharp` and `canvas` dependencies on a fresh checkout.
+- Moved developer test fixtures and original audio source-page captures out of the Skill install directory. The installed audio library still includes license records and credits for offline use.
+
+## 2026-11-21 — A8 Studio Ghibli Style (v2026.11.21)
+
+- Added A8 to the Model Engine, with production guidance, standalone prompts, and reference frames from the approved Flow clips.
+- Documented text-to-video for new scenes, frame handoffs for continuous shots, and checks for character integrity, motion, and visual consistency.
+- Published two showcase clips in the approved order: Mountain Workshop first, Coastal Courier second. Updated nine README files across eight languages, bringing the public gallery to 15 styles.
+
 ## 2026-11-18 — Code Engine rendering performance (v2026.11.18)
 
 - B1–B4 load artwork only for the active shot and write generated sound effects in chunks, reducing peak memory.

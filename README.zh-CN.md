@@ -9,11 +9,14 @@
 [![GitHub Stars](https://img.shields.io/github/stars/kaomei/stickman-video-director?style=flat-square)](https://github.com/kaomei/stickman-video-director/stargazers)
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
-几分钟内，通过 14 款实操验证的画风把原始文案变成高完播率动画视频 —— 镜头调度、旁白配音与音效设计一键配齐。
+**发一句话给 AI Agent，拿回一条完整的火柴人视频。**<br>
+脚本、配音、字幕与音效全包 · 17 款实操验证的画风 · 支持 Claude Code、Codex 等
+
+💬 发一句话 → ✅ 确认脚本和预览 → 🎬 拿到成片
 
 **告别繁琐动效手搓，不交每月几十刀的软件订阅税。日更内容，轻松无压力。**
 
-[快速上手](#quick-start) · [样片展厅](#style-gallery) · [常见问题](#faq) · [路线图](#road-to-10000-stars--creator-ecosystem) · [交流社区](#community)
+[快速上手](#quick-start) · [X 教程](https://x.com/AveryRunsAI/status/2124444676937621723) · [常见问题](#faq) · [路线图](#road-to-10000-stars--creator-ecosystem) · [交流社区](#community)
 
 *⭐ 欢迎点亮 Star，第一时间解锁最新画风与功能更新！*
 
@@ -22,66 +25,66 @@
 <table width="100%">
 <tr>
 <td width="50%" align="center">
-<strong>经典黑白风</strong><br>
+<b>A1-</b><strong>经典黑白风</strong><br>
 <a href="#a1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif" alt="经典黑白风火柴人动画：黑底白线、动态科普" width="90%"></a>
 </td>
 <td width="50%" align="center">
-<strong>极简线稿风</strong><br>
+<b>B1-</b><strong>极简线稿风</strong><br>
 <a href="#b1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="极简线稿风火柴人视频：生动角色、重点文字与微动画" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>现代潮酷风</strong><br>
+<b>A2-</b><strong>现代潮酷风</strong><br>
 <a href="#a2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif" alt="现代潮酷风火柴人动画：红帽角色、科技光效" width="90%"></a>
 </td>
 <td width="50%" align="center">
-<strong>彩色手绘风</strong><br>
+<b>B2-</b><strong>彩色手绘风</strong><br>
 <a href="#b2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="彩色手绘风：安静的卧室与沿河漂走的念头" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>史前洞穴风</strong><br>
+<b>A3-</b><strong>史前洞穴风</strong><br>
 <a href="#a3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif" alt="史前洞穴风火柴人动画：洞穴故事、反转短片" width="90%"></a>
 </td>
 <!-- b3:hero:start -->
 <td width="50%" align="center">
-<strong>复古电视风</strong><br>
+<b>B3-</b><strong>复古电视风</strong><br>
 <a href="#b3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="复古电视风凌晨三点电视悬疑短片，圆润白色角色" width="90%"></a>
 </td>
 <!-- b3:hero:end -->
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>治愈故事风</strong><br>
+<b>A4-</b><strong>治愈故事风</strong><br>
 <a href="#a4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="治愈故事风火柴人动画：彩色场景、生活共鸣" width="90%"></a>
 </td>
 <td width="50%" align="center">
-<strong>求生短剧风</strong><br>
+<b>B4-</b><strong>求生短剧风</strong><br>
 <a href="#b4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4 · 求生短剧风" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>历史卡通风</strong><br>
+<b>A5-</b><strong>历史卡通风</strong><br>
 <a href="#style-5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan-hero.gif" alt="历史卡通风火柴人动画：江户日本的武士故事" width="90%"></a>
 </td>
 <!-- b5:hero:start -->
 <td width="50%" align="center">
-<strong>角色解说风</strong><br>
+<b>B5-</b><strong>角色解说风</strong><br>
 <a href="#b5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="B5 角色解说：为什么不愿开口求助，个性主讲人与火柴人小剧场" width="90%"></a>
 </td>
 <!-- b5:hero:end -->
 </tr>
 <tr>
 <td width="50%" align="center">
-<strong>暖金暗影风</strong><br>
+<b>A6-</b><strong>暖金暗影风</strong><br>
 <a href="#a6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="暖金暗影风火柴人动画：暖光与深邃暗影中的城市，主角身穿橙色连帽衫" width="90%"></a>
 </td>
 <!-- b6:hero:start -->
 <td width="50%" align="center">
-<strong>动感 Meme 风</strong><br>
+<b>B6-</b><strong>动感 Meme 风</strong><br>
 <a href="#b6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · 动感 Meme 风" width="90%"></a>
 </td>
 <!-- b6:hero:end -->
@@ -89,16 +92,39 @@
 <tr>
 <!-- a7:hero:start -->
 <td width="50%" align="center">
-<strong>橡皮管动画风</strong><br>
+<b>A7-</b><strong>橡皮管动画风</strong><br>
 <a href="#a7"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · 橡皮管动画风" width="90%"></a>
 </td>
 <!-- a7:hero:end -->
 <!-- b7:hero:start -->
 <td width="50%" align="center">
-<strong>像素剧场风</strong><br>
+<b>B7-</b><strong>像素剧场风</strong><br>
 <a href="#b7"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="B7 · 像素剧场风" width="90%"></a>
 </td>
 <!-- b7:hero:end -->
+</tr>
+<tr>
+<!-- a8:hero:start -->
+<td width="50%" align="center">
+<b>A8-</b><strong>吉卜力画风</strong><br>
+<a href="#a8"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · 吉卜力画风" width="90%"></a>
+</td>
+<!-- a8:hero:end -->
+<!-- b8:hero:start -->
+<td width="50%" align="center">
+<b>B8-</b><strong>希腊神话风</strong><br>
+<a href="#b8"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="B8 · 希腊神话风" width="90%"></a>
+</td>
+<!-- b8:hero:end -->
+</tr>
+<tr>
+<!-- a9:hero:start -->
+<td width="50%" align="center">
+<b>A9-</b><strong>方块沙盒风</strong><br>
+<a href="#a9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 方块沙盒风" width="90%"></a>
+</td>
+<!-- a9:hero:end -->
+<td width="50%" align="center"></td>
 </tr>
 </table>
 
@@ -195,6 +221,8 @@ https://github.com/kaomei/stickman-video-director
 安装成功后读取 SKILL.md，并告诉我你已就绪。
 ```
 
+如果你更习惯用终端，或者安装时遇到超时，可以参考[手动安装说明](skills/directing-stickman-videos/references/installation-troubleshooting.md)。
+
 ### Step 2：选择画风和模式，一句话开始创作
 
 选好喜欢的「[A 模式](#a-styles)」或「[B 模式](#b-styles)」画风，再复制下方对应的提示词，换成自己的需求后发给 AI 助手：
@@ -213,8 +241,8 @@ https://github.com/kaomei/stickman-video-director
 我确认通过后，再提供独立可用的逐段视频生成提示词。
 ```
 
-- **出片流程：** 分镜确认后，可自行手动生成，也可让 Agent 通过内置浏览器操作（先用低分辨率试片，满意后再连续制作并剪辑成片）。
-- **推荐平台：** 推荐使用 Google Flow，便于接近样片效果；首次制作可参考 [X 详细教程](https://x.com/CrazyKaomei/status/2102311241046008268)。
+- **出片流程：** 分镜确认后，可自行手动生成，也可让 Agent 通过内置浏览器操作（先用低分辨率试片，满意后再连续制作并剪辑成片）。 生成片段可按剧情需要拆剪、拼接，无需与成片镜头一一对应。
+- **推荐平台：** 推荐使用 Google Flow，便于接近样片效果；首次制作可参考 [X 详细教程](https://x.com/AveryRunsAI/status/2124444676937621723?a=ONRkcoLggSVni_b78rQ&s=20)。
 
 <a id="autopilot-start"></a>
 
@@ -249,7 +277,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 ## 🎨 A 模式画风一览
 
-当前 A 模式样片效果基于 [Google Flow](https://flow.google.com/) 制作，也可自行选择其它视频生成平台。<strong>交由 Agent 自动出片前，请确认账号已登录且有可用额度。</strong>
+当前 A 模式样片效果基于 [Google Flow](https://flow.google.com/) 制作，也可自行选择其他视频生成平台。<strong>交由 Agent 自动出片前，请确认账号已登录且有可用额度。</strong>
 
 按 A1、A2、A3…更新，每个画风下展示对应的动画样片。
 
@@ -294,7 +322,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 - **视觉亮点**：粗犷手绘、土色世界与鲜明表情；笑点藏在角色互动、反应镜头和恰到好处的停顿里。
 - **适合内容**：职场讽刺、人性观察、史前脑洞、黑色幽默、寓言与儿童英语故事。
 
-| 案例 1：人类的第一份工作是怎么来的？ | 案例 2：人类第一次发现火源 |
+| 样片 1：人类的第一份工作是怎么来的？ | 样片 2：人类第一次发现火源 |
 |:---:|:---:|
 | <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif" alt="人类的第一份工作是怎么来的？动态预览" width="360"> | <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-3-community-fire.gif" alt="人类第一次发现火源——粉丝作品" width="360"> |
 | 史前故事 · 职场反转 | 火源主题 · 粉丝作品 |
@@ -310,7 +338,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 - **视觉亮点**：彩色日常场景、柔和光影与自然的小动作；镜头靠近时看见犹豫，拉远时留下一点释然。
 - **适合内容**：生活共鸣、人际关系、心理成长、习惯养成，以及温暖但不回避焦虑与疲惫的故事。
 
-| 案例 1：通勤路上的消息焦虑 | 案例 2：把时间留给自己 |
+| 样片 1：通勤路上的消息焦虑 | 样片 2：把时间留给自己 |
 |:---:|:---:|
 | <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-station.gif" alt="治愈故事风：地铁站里的消息焦虑" width="360"> | <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="治愈故事风：露天咖啡座的休息时刻" width="360"> |
 | 地铁站 · 行走跟拍 · 情绪近景 | 露天咖啡座 · 暖光树影 · 日常动作 |
@@ -327,7 +355,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 - **视觉亮点**：白色圆头、利落墨线与彩色时代场景；服饰、建筑和道具交代年代，人物反应与情节反差带出趣味。
 - **适合内容**：世界历史、文明趣事、古人日常、人物故事与轻幽默历史短片。
 
-| 案例 1：江户日本 · 武士的日常 | 案例 2：古埃及 · 猫与木乃伊 |
+| 样片 1：江户日本 · 武士的日常 | 样片 2：古埃及 · 猫与木乃伊 |
 |:---:|:---:|
 | <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan.gif" alt="历史卡通风：江户武士与街巷日常" width="360"> | <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-egypt.gif" alt="历史卡通风：古埃及神庙、黑猫与木乃伊" width="360"> |
 | 江户街巷 · 武士服饰 · 日常反差 | 彩色神庙 · 黑猫角色 · 历史趣事 |
@@ -345,7 +373,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 - **视觉亮点**：琥珀高光、深色剪影与有纵深的城市场景；用角色行动和克制运镜制造悬念，而不是站着解释。
 - **适合内容**：“如果”脑洞、现代寓言、心理话题、意外发现与反转故事。
 
-| 示例 1：如果所有东西都便宜一万倍？ | 示例 2：物价大崩溃时代 |
+| 样片 1：如果所有东西都便宜一万倍？ | 样片 2：物价大崩溃时代 |
 |:---:|:---:|
 | <a href="assets/readme/style-6-amber-noir-mcp.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-mcp.gif" alt="暖金暗影风：物价一夜骤降的 20 秒故事" width="360"></a> | <a href="assets/readme/style-6-amber-noir-flow.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="暖金暗影风：橙色连帽衫角色在商店外的 8 秒动画" width="360"></a> |
 | Renoise MCP 示例 · 20 秒 · Tim 旁白 | Google Flow 示例 · 8 秒 · 模型原生音频 |
@@ -354,7 +382,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 <a id="a7"></a>
 
-### A7：橡皮管动画风 · Rubber Hose Animation
+### A7：橡皮管动画风
 
 细线条火柴人走进精致的复古手绘场景，用弹性肢体、夸张表情和连贯的喜剧表演，让日常小事也有老动画的戏剧感。灰绿、象牙白与少量褪红保留柔和色彩，既有年代感，也让人物清晰突出。
 
@@ -370,18 +398,41 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 <a id="a8"></a>
 
-### A8：待更新…
+### A8：吉卜力画风
 
-新的专用导演画风正在准备中。[为项目点个 Star](#road-to-10000-stars--creator-ecosystem)，关注后续更新。
+湛蓝的海天、高耸的积云和晒暖的石墙，勾勒出明亮的手绘世界。海风吹动晾衣和街边棚布，也从信使的挎包里卷走一封信。一场小冒险就从这样的日常细节开始。
 
+- **视觉亮点**：细腻的水粉背景、饱满的色块和鲜明的日照阴影，衬出赛璐璐动画般的平涂人物。火柴人保留简洁的圆脸、点眼和细线四肢。
+- **适合内容**：旅途见闻、日常小冒险、职业故事，以及带一点奇想的生活寓言。
+
+| 样片 1：山地工坊 | 样片 2：海边信使 |
+|:---:|:---:|
+| <a href="assets/readme/style-8-graphic-novel-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel-2.gif" alt="A8 · 吉卜力画风 · 样片 1：山地工坊" width="360"></a> | <a href="assets/readme/style-8-graphic-novel.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · 吉卜力画风 · 样片 2：海边信使" width="360"></a> |
+| 山地工坊远景 · 风势与拉绳动作 | 彩绘海岸街景 · 骑行与接信 |
+
+---
+
+<a id="a9"></a>
+
+### A9：方块沙盒风
+
+方头火柴人穿过积木搭成的世界。跑跳和操作机关串起故事，每次互动都能在画面里看到结果。
+
+- **视觉亮点**：白色立方体头、两点方眼和细黑四肢；从发光蘑菇林到暖色屋顶，场景随任务变化。
+- **适合内容**：短篇冒险、搭建解谜、救援和有明确任务目标的游戏故事。
+
+| 样片 1：屋顶风车 | 样片 2：蘑菇林点灯 |
+|:---:|:---:|
+| <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · 方块沙盒风 · 样片 1：屋顶风车" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 方块沙盒风 · 样片 2：蘑菇林点灯" width="360"></a> |
+| 暖色屋顶 · 手摇风车引水浇花 | 发光蘑菇林 · 能量方块点亮小路 |
 
 <a id="b-styles"></a>
 
 ## 🤖 B 模式画风一览
 
-当前 B 模式展示的样片均由 Codex 制作：使用内置<strong><code>gpt-image-2</code></strong>模型生成画面素材，再由代码驱动分层动画，在本地渲染成片。交由其它 Agent 自动出片前，<strong>请确认其具备文件读写与终端执行能力，且所需工具已配置完成。</strong>
+当前 B 模式展示的样片均由 Codex 制作：使用内置<strong><code>gpt-image-2</code></strong>模型生成画面素材，再由代码驱动分层动画，在本地渲染成片。交由其他 Agent 自动出片前，<strong>请确认其具备文件读写与终端执行能力，且所需工具已配置完成。</strong>
 
-按 B1、B2、B3…更新，每个画风下展示对应的完整视频样片。
+按 B1、B2、B3…更新，每个画风下展示对应的完整视频样片。样片说明中的 Bodi、Fola、Brian、Claire、The Pharaoh 3 等，是这些样片所用的配音音色名称，你可以选择任何声音。
 
 <a id="b1"></a>
 
@@ -394,12 +445,12 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center">案例 1：不露脸做 YouTube</th>
-    <th width="50%" align="center">案例 2：每天发内容，为什么依旧没人看？</th>
+    <th width="50%" align="center">样片 1：不露脸做 YouTube</th>
+    <th width="50%" align="center">样片 2：每天发内容，为什么依旧没人看？</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="assets/readme/b1-minimal-handdrawn.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="B1 极简线稿风案例 1：点击查看或下载不露脸的 YouTube 视频创作有声样片" width="360"></a></td>
-    <td width="50%" align="center"><a href="skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@61e202ccecf9d9926cf76e13f3284181297729b8/assets/readme/previews/b1-minimal-handdrawn-2026-10-23.gif" alt="B1 极简线稿风案例 2：点击查看或下载 Bodi 有声样片，含字幕、手绘角色与微动画" width="360"></a></td>
+    <td width="50%" align="center"><a href="assets/readme/b1-minimal-handdrawn.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="B1 极简线稿风样片 1：点击查看或下载不露脸的 YouTube 视频创作有声样片" width="360"></a></td>
+    <td width="50%" align="center"><a href="skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@61e202ccecf9d9926cf76e13f3284181297729b8/assets/readme/previews/b1-minimal-handdrawn-2026-10-23.gif" alt="B1 极简线稿风样片 2：点击查看或下载 Bodi 有声样片，含字幕、手绘角色与微动画" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">手绘角色 · 重点文字 · 微动画</td>
@@ -420,8 +471,8 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center">示例 1：为什么越想入睡，反而越清醒？</th>
-    <th width="50%" align="center">示例 2：手机解锁了，你却忘了要干什么</th>
+    <th width="50%" align="center">样片 1：为什么越想入睡，反而越清醒？</th>
+    <th width="50%" align="center">样片 2：手机解锁了，你却忘了要干什么</th>
   </tr>
   <tr>
     <td width="50%" align="center"><a href="assets/readme/b2-colorful-sleep.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="B2 彩色手绘风：安静的卧室、河上的纸船与放松的睡前时刻" width="360"></a></td>
@@ -447,8 +498,8 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center">示例 1：如果电视在凌晨三点自己打开？</th>
-    <th width="50%" align="center">示例 2：你的狗是在认错，还是在害怕？</th>
+    <th width="50%" align="center">样片 1：如果电视在凌晨三点自己打开？</th>
+    <th width="50%" align="center">样片 2：你的狗是在认错，还是在害怕？</th>
   </tr>
   <tr>
     <td width="50%" align="center"><a href="assets/readme/b3-tv-night-signal.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="复古电视风凌晨三点电视悬疑短片，圆润白色角色" width="360"></a></td>
@@ -498,7 +549,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 ### B5：角色解说风
 
-让你喜欢的头像成为频道的主讲人，其中使用知名角色需获得授权。角色在右下角开口讲述，火柴人在左侧把观点演成小剧场——被账单拖着跑、被压力压扁，抽象知识也能有笑点和记忆点。
+让你喜欢的头像成为频道的主讲人（使用知名角色需获得授权）。角色在右下角开口讲述，火柴人在左侧把观点演成小剧场——被账单拖着跑、被压力压扁，抽象知识也能有笑点和记忆点。
 
 - **视觉亮点**：暖纸背景、个性角色与黑红重点字；夸张受力、回弹和道具变形，把每句话变成看得懂的视觉比喻。
 - **声音氛围**：清晰旁白带动讲述，口型、表情与字幕跟随语音；音效卡住动作落点，轻量配乐不抢人声。
@@ -530,8 +581,8 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 夸张的 Meme 表情、不规则手绘线条和柔和色彩，把离奇故事演成有笑点的短动画。画风灵感来自 YouTube [@RicksClips3000](https://www.youtube.com/@RicksClips3000)（**约 18 万订阅者**）。宽大的场景让人物、道具和镜头都有活动空间。
 
-- **画面质感**：轻重不一的墨线、哑光颜料和柔和光影，头部、身体与场景保持统一的手绘笔触，**竖屏效果更好**。
-- **动作运镜**：横向跟拍、前后景视差、道具交接和反应特写随剧情衔接，快慢之间留出看清动作与笑点的停顿。
+- **视觉亮点**：轻重不一的墨线、哑光颜料和柔和光影，头部、身体与场景保持统一的手绘笔触，**竖屏效果更好**。
+- **动态表现**：横向跟拍、前后景视差、道具交接和反应特写随剧情衔接，快慢之间留出看清动作与笑点的停顿。
 - **适合内容**：历史奇闻、骗局故事、荒诞喜剧，以及结尾有反转的短故事。
 
 <table width="100%">
@@ -560,8 +611,8 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 把人生选择，演成一场像素小游戏。白色火柴人在小小世界里犹豫、按下按钮、错过机会；一句“无所谓”，也可能让眼前的世界悄悄消失。
 
-- **画面质感**：清晰利落的像素颗粒、富有表情的白色角色与随场景变化的配色，不用模糊缩放或平滑矢量冒充像素画。
-- **剧情表现**：角色、道具与场景联动，结尾以主题短句、像素打字声、轻柔闪字和配乐留下余韵。
+- **视觉亮点**：清晰利落的像素颗粒、富有表情的白色角色与随场景变化的配色，不用模糊缩放或平滑矢量冒充像素画。
+- **动态表现**：角色、道具与场景联动，结尾以主题短句、像素打字声、轻柔闪字和配乐留下余韵。
 - **适合内容**：人生选择、荒诞寓言、黑色幽默，以及带游戏感的情绪与成长故事。
 
 <table width="100%">
@@ -581,9 +632,39 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 <!-- b7:section:end -->
 
+<!-- b8:section:start -->
 <a id="b8"></a>
 
-### B8：待更新…
+### B8：希腊神话风
+
+一截树枝化成黄金，一顿晚餐却变成了危机。画风灵感来自 YouTube [@HeyHistorically](https://www.youtube.com/@HeyHistorically)（**约 165 万订阅者**）。走进神庙、庭院与王宫，让诸神的力量、凡人的贪念和命运的代价，化成看得见的故事。
+
+- **画面质感**：统一的二维卡通人物、富有笔触的场景与暖金光影，服饰、建筑和道具带出古老神话的气息。
+- **剧情表现**：自然的触碰、物体变化与人物反应接续发生；远景、近景和细节特写随着情节切换，让神力的惊喜与代价逐步显现。
+- **适合内容**：希腊神话、传奇故事，以及围绕权力、命运与选择展开的叙事短片。
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">样片 1：迈达斯点金术</th>
+    <th width="50%" align="center">样片 2：无昼之国</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.24/b8-midas-approved-r3-v1.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="样片 1：迈达斯点金术" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.24/b8-kingdom-without-dawn.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-greek-mythology.gif" alt="样片 2：无昼之国" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Myrrdin 旁白 · 卡通人物动画 · 剧情音效</td>
+    <td align="center">角色配音 · 纵深揭示 · 剧情音效</td>
+  </tr>
+</table>
+
+<!-- b8:section:end -->
+
+---
+
+<a id="b9"></a>
+
+### B9：待更新…
 
 新的代码引擎画风与代码动画正在准备中。[为项目点个 Star](#road-to-10000-stars--creator-ecosystem)，关注后续更新。
 
@@ -657,7 +738,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 ### Q1. 这真的是 100% 免费的吗？有没有隐藏收费？
 
-是的。Stickman Video Director 采用 MIT 开源协议，100% 完全免费且开源，你可以自由用于个人创作或商业变现。不同于传统每月收取 $30–$60 昂贵月费的商业软件，本项目没有任何订阅费。你只需根据自己选择调用的第三方大模型服务（如 Google Gemini、Claude 或 ElevenLabs）按需支付官方 API 费用。
+是的，Skill 本身完全免费：采用 MIT 开源协议，可用于个人创作或商业变现，没有任何订阅费，不同于每月收取 $30–$60 的商业软件。没有隐藏收费，但你接入的服务会按各自标准收费：AI Agent 的订阅（如 Codex 或 Claude Code）、生图或配音等第三方服务需按需支付官方 API 费用（如 Google Gemini 或 ElevenLabs），以及 A 模式在 Google Flow 等平台生成视频所用的积分。
 
 <!-- readme:platforms -->
 
@@ -683,11 +764,11 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 - **黄金 3 秒钩子**：将开篇第一句话重构为视觉反差或悬念冲突，瞬间抓住注意力防止观众划走；
 - **爆款视觉隐喻**：把枯燥抽象的概念转化为具象的搞笑视觉梗（例如把“精神内耗”具象化为一个疯狂自转的仓鼠轮，把“被掏空”具象化为头顶仅剩 1% 的低电量进度条）；
-- **卡点与节奏留白**：内置情绪铺垫、反转神表情与音效提示点（SFX），完美还原 Casually Explained 等顶流创作者的幽默节奏。
+- **卡点与节奏留白**：内置情绪铺垫、反转神表情与音效提示点（SFX），参考 Casually Explained 等创作者的幽默节奏。
 
 ### Q6. 生成的视频可以在 YouTube 和 TikTok 上开通收益变现吗？
 
-完全可以。无脸号创作者最担心被平台判定为“搬运重复内容（Reused Content）”或“低质 AI 垃圾”导致无法获利。由于本项目生成的是具有高度原创叙事节奏、独特视觉分镜和有针对性撰写的故事脚本，成片完全属于高价值原创内容，符合 YouTube 创作者收益计划（YPP）与 TikTok 创作者基金的变现标准。
+可以，视频由你发布，也可以用于变现。无脸号创作者最担心被判定为“搬运重复内容（Reused Content）”。本项目为每个视频单独撰写脚本、安排叙事节奏和视觉分镜，而不是重复使用素材，这正是平台判断原创性时看重的地方。不过，能否通过 YouTube 创作者收益计划（YPP）或 TikTok 创作者奖励计划，最终由平台根据整个频道来决定：建议加入你自己的观点和声音，持续更新，并遵守各平台关于 AI 生成内容的规定。
 
 ### Q7. 我需要懂编程或者拥有昂贵的高性能显卡吗？
 
@@ -697,18 +778,19 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 <a id="road-to-10000-stars--creator-ecosystem"></a>
 
-## ⭐ 迈向 20,000 Stars 与创作者生态
+## ⭐ 迈向 20,000 Stars
 
-**每一颗 Star，都为下一次更新添一把火！** 我们正在一起打造一个 100% 免费、开源的工作室，帮助独立创作者运营不露脸频道，无需每月支付 50 美元的 SaaS 订阅费。
+**每一颗 Star，都为下一次更新添一把火！** 我们正在一起打造一个免费、开源的工作室，帮助独立创作者运营不露脸频道，无需每月支付 50 美元的 SaaS 订阅费。[为项目点个 Star](https://github.com/kaomei/stickman-video-director)，一起解锁下一个里程碑。
 
 - [x] **1,000 Stars**：已推出模型引擎 + 5 种核心画风
-- [x] **3,000 Stars**：已推出代码引擎，一键生成视频
+- [x] **3,000 Stars**：已推出代码引擎，从脚本到成片自动完成
 - [x] **6,000 Stars**：已上线 10+ 优质新画风
 - [ ] **🔥 10,000 Stars**：
   - 提供 A/B 模式通用的 1,000+ 条 YouTube 脚本提示词库
-  - [B 模式声音素材库](skills/directing-stickman-videos/references/b-audio-library.md)：774 款音效/声音转场 + 31 首背景乐 + 85 条短音乐句，按 B 画风和剧情动作推荐，可离线导出，附逐项许可和必要署名
+  - [B 模式声音素材库](skills/directing-stickman-videos/references/b-audio-library.md)：已上线，含 774 款音效/声音转场、31 首背景乐和 85 条短音乐句，附授权，可直接使用
 - [ ] **20,000 Stars**：
-  - 推出 Stickman AI 视频工作台——从创意到成片，全程自动化
+  - 频道自动驾驶——给出你的频道方向，一次生成一周可直接发布的视频，并配好封面和标题
+  - 推出 Stickman AI 视频工作台——开源桌面应用：粘贴脚本、选择画风，在可视化时间线上预览和调整每个镜头，然后渲染成片，无需使用终端
   - 更多惊喜，一起期待吧～
 
 <div align="center">
@@ -725,7 +807,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 ## 🔮 计划中的画风
 
-我们正在为最受欢迎的不露脸 YouTube 内容领域训练新的专用引擎：
+我们正在为最受欢迎的不露脸 YouTube 内容领域开发新画风：
 
 - **OverSimplified 式历史与传说** — 迷你历史人物、征服箭头与讽刺战役地图
 - **火柴人格斗与速度线** — Alan Becker 式动态打斗、武术与冲击帧
@@ -743,7 +825,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 - **推荐画风**：发送视觉参考链接 + 你想做的内容领域。
 - **作品展示**：用这个工具制作了视频？发送作品链接，就有机会在本 README 和官方 YouTube 频道中展示！
 
-🔔 **在 X 上关注 [@CrazyKaomei](https://x.com/CrazyKaomei)，获取每日视频制作流程、自动化工具与频道增长 SOP。**
+🔔 **在 X 上关注 [@AveryRunsAI](https://x.com/AveryRunsAI)，获取最新教程、视频制作流程、自动化工具与频道增长技巧。**
 
 ## 📄 许可证
 
